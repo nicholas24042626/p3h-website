@@ -1,6 +1,6 @@
 /* Reading preferences and journey guidance share the existing P3H palette. */
 body { font-size: 1.0625rem; }
-html[data-text-size="large"] { font-size: 125%; }
+html { font-size: var(--text-scale, 100%); }
 [hidden] { display: none !important; }
 .skip-link { z-index: 100; }
 main { overflow-wrap: anywhere; }
@@ -13,6 +13,8 @@ button { font: inherit; }
 .reading-tools a { color: #813711; font-size: .9375rem; }
 .reading-controls { font-size: .875rem; gap: .5rem; }
 .reading-controls button, .language-options button { border: 1px solid #927564; border-radius: 6px; background: #fff; color: #49352c; padding: .5rem .75rem; cursor: pointer; }
+.reading-controls [data-size-action] { width: 44px; height: 44px; min-width: 44px; justify-content: center; padding: 0; border-radius: 50%; font-size: 1.25rem; line-height: 1; }
+.reading-controls [data-size-action]:disabled { opacity: .5; cursor: not-allowed; }
 .reading-controls button[aria-pressed="true"], .language-options button[aria-pressed="true"] { background: #813711; color: #fff; border-color: #813711; }
 .reading-controls button:hover, .language-options button:hover { outline: 2px solid #813711; outline-offset: 1px; }
 .main-nav a, .menu-toggle { min-height: 44px; }
@@ -26,7 +28,8 @@ button { font: inherit; }
 .journey-card:nth-child(3) { border-top-color: #80709a; }
 .journey-card h3 { margin-top: 0; }
 .journey-card .button { margin-top: auto; }
-.journey-young { margin-top: var(--grid-gap); background: #fff; border: 1px solid var(--line); border-radius: 14px; }
+.journey-young { margin-top: var(--grid-gap); border-top: 4px solid #bd6b3c; }
+.journey-young h3 { margin-top: 0; }
 .journey-young p:last-child { margin-bottom: 0; }
 .language-options { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem; margin-top: 1.5rem; }
 .reading-tools .language-options { margin-top: 0; gap: .5rem; }
@@ -61,7 +64,7 @@ html[lang="zh-Hans-SG"] h1, html[lang="zh-Hans-SG"] h2, html[lang="zh-Hans-SG"] 
 }
 @media print {
   @page { margin: 16mm; }
-  html, html[data-text-size="large"] { font-size: 11pt; }
+  html { font-size: 11pt; }
   body { color: #000; background: #fff; }
   .site-header, .reading-tools, .site-footer, .home-shortcuts, .language-options, .journey-nav, .workspace-nav, .skip-link { display: none !important; }
   .container, .header-inner { width: 100%; max-width: none; }

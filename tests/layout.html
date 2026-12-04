@@ -38,6 +38,15 @@
       if (title) check(close(parseFloat(css(title).fontSize), 1.25 * parseFloat(css(doc.documentElement).fontSize)), `${label}: card heading size`);
     });
     const journey = [...doc.querySelectorAll('.journey-card')];
+    const pillars = [...doc.querySelectorAll('.pillar-card')];
+    check(!pillars.length || pillars.length === 4, `${label}: four homepage pillars`);
+    for (let i = 1; i < pillars.length; i++) {
+      const previous = pillars[i - 1], current = pillars[i];
+      if (close(previous.getBoundingClientRect().top, current.getBoundingClientRect().top)) {
+        check(close(previous.getBoundingClientRect().bottom, current.getBoundingClientRect().bottom), `${label}: aligned pillar cards`);
+        check(close(previous.querySelector('.pillar-copy > .button').getBoundingClientRect().bottom, current.querySelector('.pillar-copy > .button').getBoundingClientRect().bottom), `${label}: aligned pillar actions`);
+      }
+    }
     for (let i = 1; i < journey.length; i++) {
       const prev = journey[i - 1], current = journey[i];
       const a = prev.getBoundingClientRect(), b = current.getBoundingClientRect();
@@ -70,7 +79,7 @@
   }
   for (const width of [1280, 768, 390]) {
     for (const language of ['en', 'zh']) {
-      for (const page of ['index.html', 'assistance.html', 'activities.html', 'eligibility.html', 'resources.html', 'contact.html', 'caregiving-journey.html']) {
+      for (const page of ['index.html', 'activities.html', 'eligibility.html', 'resources.html', 'contact.html', 'caregiving-journey.html', 'tzuchi-resources.html']) {
         inspect(await load(page, width, language), `${page} ${width}px ${language}`);
       }
     }

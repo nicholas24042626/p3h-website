@@ -1,0 +1,38 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Resource groups and partner logos</title>
+<pre id="results">Running...</pre><iframe title="Website under test" style="width:100%;height:1800px;border:0"></iframe>
+<script>
+(async () => {
+  const frame = document.querySelector('iframe'), results = [];
+  const tick = () => new Promise(resolve => setTimeout(resolve, 100));
+  const check = (name, ok) => { if (!ok) throw Error(name); results.push('PASS: ' + name); };
+  async function load(path) { await new Promise(resolve => { frame.onload = resolve; frame.src = '../' + path; }); await tick(); return frame.contentDocument; }
+  let doc = await load('caregiver-resources.html');
+  check('Directory is named Other Caregiver Resources', doc.querySelector('h1').textContent === 'Other Caregiver Resources');
+  check('Carers Hub and live article cards belong to the external directory', !!doc.querySelector('a[href="https://www.carershub.sg/"]') && !!doc.querySelector('#latest-articles'));
+  check('The existing directory retains all 94 entries', doc.querySelectorAll('.resource-card').length === 94);
+  const search = doc.querySelector('#resource-search'); search.value = 'IMDA'; search.dispatchEvent(new Event('input'));
+  check('Directory search still filters resources', doc.querySelectorAll('.resource-card:not([hidden])').length === 2);
+  doc = await load('resources.html?lang=en');
+  const collectionDestinations = [...doc.querySelectorAll('.resource-cards a')].map(link => new URL(link.href).pathname);
+  check('Both collections link to their own pages', collectionDestinations.includes('/tzuchi-resources.html') && collectionDestinations.includes('/caregiver-resources.html'));
+  check('Collection content is absent from Resources and FAQs', !doc.querySelector('#tzu-chi-resources') && !doc.querySelector('#latest-articles') && !doc.querySelector('a[href$="p3h-caregiver-support.pdf"]') && !doc.querySelector('.resource-card'));
+  doc = await load('tzuchi-resources.html?lang=en');
+  check('Tzu Chi resources have their own page', doc.querySelector('h1').textContent === 'Tzu Chi Caregiver Resources');
+  check('Tzu Chi section contains the guide, standee and exercise resources', doc.querySelectorAll('#tzu-chi-resources article').length === 6 && !!doc.querySelector('#tzu-chi-resources a[href$=".pdf"]'));
+  check('Carers Hub is not presented as a Tzu Chi resource', !doc.querySelector('#tzu-chi-resources a[href*="carershub"]') && !doc.querySelector('#latest-articles'));
+  doc = await load('contact.html?lang=en');
+  check('Caregivers can leave contact details without describing their situation', doc.body.textContent.includes('just leave your contact details and our team will reach out') && !doc.body.textContent.includes('a brief description of your caring responsibilities'));
+  doc = await load('index.html?lang=en');
+  doc.querySelector('#about').open = true;
+  doc.documentElement.style.scrollBehavior = 'auto'; doc.body.style.scrollBehavior = 'auto';
+  const logos = [...doc.querySelectorAll('.partner-logos img')]; logos.forEach(image => image.loading = 'eager');
+  for (let attempt = 0; attempt < 100 && !logos.every(image => image.complete && image.naturalWidth); attempt++) await tick();
+  check('Each of the eight partner cards has a logo', doc.querySelectorAll('.partner-logos').length === 8);
+  const glowCards = [...doc.querySelectorAll('.partner-grid .card')].filter(card => ['Nanyang (GLOW)', 'Bukit Batok (GLOW)'].includes(card.querySelector('h2')?.textContent.trim()));
+  check('Both GLOW locations use the supplied logo', glowCards.length === 2 && glowCards.every(card => card.querySelector('.partner-logos img')?.getAttribute('src') === 'assets/images/partners/glow-logo.png'));
+  check('All nine organisation logos load successfully', logos.length === 9 && logos.every(image => image.complete && image.naturalWidth > 0));
+  check('Logos fit within their cards', logos.every(image => image.getBoundingClientRect().right <= image.closest('.card').getBoundingClientRect().right));
+  doc.querySelector('.partner-grid').scrollIntoView({behavior:'instant'});
+  document.querySelector('#results').textContent = results.join('\n') + '\n\n' + results.length + ' checks passed';
+})().catch(error => { document.querySelector('#results').textContent = 'FAIL: ' + error.stack; });
+</script></html>

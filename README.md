@@ -18,7 +18,7 @@ Open `tests/eligibility.html` on the local server to check age/ADL/income bounda
 
 ## Live Carers Hub articles
 
-Resources & FAQs includes the three newest dated articles from Carers Hub's Singapore caregiver article library. `Articles-Api.ps1` reads the fixed public `https://www.carershub.sg/articles` index, extracts titles/publication dates/authors/canonical article links and matching publisher thumbnails, deduplicates them and sorts by publication date. Future dates, offsite links and invalid records are rejected. It does not copy article bodies or image files, import third-party scripts, or share user accounts or cookies. Thumbnail URLs are restricted to Carers Hub's public raster image paths; unavailable images show a neutral fallback without breaking the cards.
+Other Caregiver Resources (`caregiver-resources.html`) includes the three newest dated articles from Carers Hub's Singapore caregiver article library. `Articles-Api.ps1` reads the fixed public `https://www.carershub.sg/articles` index, extracts titles/publication dates/authors/canonical article links and matching publisher thumbnails, deduplicates them and sorts by publication date. Future dates, offsite links and invalid records are rejected. It does not copy article bodies or image files, import third-party scripts, or share user accounts or cookies. Thumbnail URLs are restricted to Carers Hub's public raster image paths; unavailable images show a neutral fallback without breaking the cards.
 
 `GET /api/articles` is public. Successful results are cached privately in `.p3h-data/carershub-articles.json` for one hour; requests after expiry refresh the index, with a ten-minute retry backoff after failures. The last valid result survives outages and restarts. The UI checks the endpoint on load and periodically while visible, labels saved results honestly, and shows the last successful check time in Singapore time. Article titles stay in their original English while surrounding controls and dates follow the site's language switch.
 
@@ -42,7 +42,7 @@ Run `powershell -NoProfile -ExecutionPolicy Bypass -File .\tests\Activities-Api.
 
 ## Content and sources
 
-Programme content comes from the supplied P3H background and bilingual standee. The four support areas, financial grants, referral services, training now live together on `assistance.html`.
+Programme content comes from the supplied P3H background and bilingual standee. The four P3H pillars lead the homepage. Financial grants, care services and training listings live on `resources.html`. The starting-stage chooser and detailed guides live on `caregiving-journey.html`.
 
 
 The grant acknowledgement links to the official Income announcement:
@@ -52,7 +52,7 @@ WhatsApp (6859 1962), email (caregiversupport@tzuchi.org.sg), islandwide coverag
 
 ## Files
 
-- Edit the seven canonical pages: `index.html`, `assistance.html`, `activities.html`, `eligibility.html`, `resources.html`, `contact.html` and `caregiving-journey.html`.
+- Edit the six canonical pages: `index.html`, `activities.html`, `eligibility.html`, `resources.html`, `contact.html`, `caregiving-journey.html` and `tzuchi-resources.html`.
 - Other HTML routes, including `streams/`, are generated compatibility copies. Do not edit them directly.
 - `tools/Sync-Layout.ps1` owns primary navigation, the footer, canonical links and compatibility copies. Run it after editing content: `powershell -NoProfile -ExecutionPolicy Bypass -File .\tools\Sync-Layout.ps1`.
 - `css/refinements.css` applies the warm orange P3H styling after existing styles.
@@ -60,7 +60,7 @@ WhatsApp (6859 1962), email (caregiversupport@tzuchi.org.sg), islandwide coverag
 - All seven canonical pages share one English / 中文 switch, including navigation, reading controls, FAQs, accessible labels and slideshow counters. English is the first-visit default; no automatic browser-language detection is used. Explicit `?lang=en` / `?lang=zh` links override the saved preference. Internal HTML links carry the current language, including new tabs and compatibility routes. External sites and documents retain their original language.
 - `js/translations.js` contains reviewed Singapore Simplified Chinese copy keyed by normalised English source text. `js/i18n.js` applies the translations while preserving existing markup, filters, focus and section bookmarks. Update dictionary entries whenever English source text changes. The journey guide keeps longer paired `data-language` blocks in its HTML; update both versions together. No translation service, API key or network request is required.
 - English source HTML is the fallback without JavaScript; Chinese guide blocks and inactive controls stay hidden. Text size and site-language preferences use browser-local storage when available; they contain no personal or health information. Browser zoom and print remain usable without JavaScript. Printing with JavaScript temporarily expands disclosures, includes all support sections and restores the previous disclosure state afterward.
-- `js/main.js` controls mobile navigation, active-page indicators and support sections with bookmark and browser history support. Without JavaScript, all sections remain readable.
+- `js/main.js` controls mobile navigation, active-page indicators, catalogue/disclosure bookmarks and the independent grant/service filters. Without JavaScript, all sections remain readable.
 - FAQs use native HTML disclosure elements and work without JavaScript.
 - `assets/documents/p3h-caregiver-support.pdf` is the original print standee.
 
@@ -76,11 +76,11 @@ Add approved activity content to `activities.html` and confirmed visit arrangeme
 
 ## Navigation and maintenance
 
-The primary navigation is **Home / Caregiver support / Activities / Eligibility / Resources & FAQs / Contact**. Every page has a visible current-page indicator and a Home link. Support functions are reachable through the Caregiver support page and its four section links. Registration and visit guidance live on Contact; FAQs and downloads live on Resources & FAQs.
+The primary navigation is **Home / Your journey / Activities / Eligibility / Resources & FAQs / Contact**. Every page has a visible current-page indicator and a Home link. Home highlights the four named pillars with photos, descriptions and relevant next steps. Your journey contains the separate Where would you like to start? chooser. Resources contains independent expandable grant, service and training catalogues; bookmarks open the correct catalogue. Registration and visit guidance live on Contact; FAQs and downloads live on Resources & FAQs.
 
 Regular text hyperlinks open a new tab with `noopener noreferrer`. Navigation menus, section links, buttons, the brand link and Skip to content stay in the current tab. Browsers may hand email or messaging links to the visitor's configured application.
 
-See [NAVIGATION-AUDIT.md](NAVIGATION-AUDIT.md) for the original route audit, feature ownership, old URL mapping, journey comparisons and verification results. Old URLs serve complete copies of their canonical workspace without redirect hops. They carry canonical links and `noindex,follow`, and are excluded from chatbot grounding.
+See [NAVIGATION-AUDIT.md](NAVIGATION-AUDIT.md) for the original route audit, feature ownership, old URL mapping, journey comparisons and verification results. Legacy stream URLs serve complete copies of Home, while how-we-help and programmes serve Resources with the appropriate catalogue opened. The removed assistance.html file is not generated; the local server redirects that retired URL to Home, and old catalogue fragments move to Resources. Public hosting should preserve this retired-URL redirect. They carry canonical links and `noindex,follow`, and are excluded from chatbot grounding.
 
 Run `powershell -NoProfile -ExecutionPolicy Bypass -File .\tests\Navigation.Tests.ps1` to validate navigation, content retention, local files, fragments and structural nesting. With the local server running, open `/tests/navigation.html` to check in-page sections, bookmarks, Back/Forward history, filters, compatibility routes, responsive navigation, language switching, persistent text size and print disclosure restoration. Run the browser checks at desktop and mobile widths (use `?width=375` for an exact mobile iframe).
 
@@ -103,3 +103,5 @@ The chatbot has been removed from all public pages. Its JavaScript, API implemen
 The supplied media release dated 7 April 2026 is available at assets/documents/p3h-media-release-20260407.pdf. It confirms the 1 April soft launch at GLOW (Nanyang), Healthy-Tec collaboration, home/centre respite and micro jobs. The published annual caregiver targets sum to 2,800 (700 + 900 + 1,200), replacing the earlier rounded 3,000 figure. Confirm current visit arrangements with the team.
 
 The launch media release is retained as an archival source and is no longer linked from the public resources page because it describes a retired feature.
+
+Tzu Chi Caregiver Resources lives on tzuchi-resources.html. Resources & FAQs links to this collection and the Other Caregiver Resources directory, without repeating their contents.

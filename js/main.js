@@ -1,23 +1,56 @@
 document.documentElement.classList.add('js');
+const p3hSiteRoot = new URL('../', document.currentScript.src);
 document.addEventListener('DOMContentLoaded', () => {
+  // Old Caregiver support bookmarks now belong to the resource catalogues.
+  const movedResourceAnchors = ['financial-support', 'other-assistance', 'training-programmes', 'daily-living', 'caregiving-support', 'training-equipment', 'home-care', 'food-work', 'monitoring'];
+  if (document.body.dataset.page === 'home' && movedResourceAnchors.includes(location.hash.slice(1))) {
+    const destination = new URL('resources.html', p3hSiteRoot);
+    destination.hash = location.hash;
+    const selectedLanguage = new URLSearchParams(location.search).get('lang');
+    if (selectedLanguage === 'en' || selectedLanguage === 'zh') destination.searchParams.set('lang', selectedLanguage);
+    location.replace(destination.href); return;
+  }
   // Preferences are optional: reading controls still work if storage is blocked.
   const preference = {
     get(key) { try { return localStorage.getItem(key); } catch { return null; } },
     set(key, value) { try { localStorage.setItem(key, value); } catch { /* Session-only preference. */ } }
   };
-  const textButtons = [...document.querySelectorAll('[data-text-size]')];
-  const setTextSize = value => {
-    const size = value === 'large' ? 'large' : 'standard';
-    document.documentElement.dataset.textSize = size;
-    textButtons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.textSize === size)));
+  const minTextScale = 80;
+  const maxTextScale = 160;
+  const textScaleStep = 10;
+  const textSizeButtons = [...document.querySelectorAll('[data-reading-controls] [data-size-action]')];
+  const storedTextScale = preference.get('p3h-text-size');
+  const parseTextScale = value => {
+    if (value === 'large') return 130;
+    if (value === 'standard' || value === null) return 100;
+    const scale = Number(value);
+    return Number.isInteger(scale) && scale >= minTextScale && scale <= maxTextScale && (scale - minTextScale) % textScaleStep === 0
+      ? scale
+      : 100;
   };
-  setTextSize(preference.get('p3h-text-size'));
+  let textScale = parseTextScale(storedTextScale);
+  const applyTextScale = () => {
+    document.documentElement.dataset.textScale = String(textScale);
+    document.documentElement.style.setProperty('--text-scale', `${textScale}%`);
+    textSizeButtons.forEach(button => {
+      button.disabled = button.dataset.sizeAction === 'decrease'
+        ? textScale <= minTextScale
+        : textScale >= maxTextScale;
+    });
+  };
+  applyTextScale();
   document.querySelectorAll('[data-reading-controls]').forEach(controls => { controls.hidden = false; });
-  textButtons.forEach(button => button.addEventListener('click', () => {
-    setTextSize(button.dataset.textSize);
-    preference.set('p3h-text-size', button.dataset.textSize);
+  textSizeButtons.forEach(button => button.addEventListener('click', () => {
+    const direction = button.dataset.sizeAction === 'increase' ? 1 : -1;
+    textScale = Math.min(maxTextScale, Math.max(minTextScale, textScale + direction * textScaleStep));
+    applyTextScale();
+    preference.set('p3h-text-size', String(textScale));
   }));
-  document.querySelectorAll('[data-print]').forEach(button => button.addEventListener('click', () => window.print()));
+  document.querySelectorAll('[data-size-reset]').forEach(button => button.addEventListener('click', () => {
+    textScale = 100;
+    applyTextScale();
+    preference.set('p3h-text-size', '100');
+  }));
 
   // Expand disclosures temporarily for printing, then restore the reader's view.
   let printDisclosures = [];
@@ -42,10 +75,12 @@ document.addEventListener('DOMContentLoaded', () => {
   const revealAnchor = () => {
     const id = location.hash.slice(1) || document.body.dataset.defaultTarget;
     const target = id && document.getElementById(decodeURIComponent(id));
-    if (target?.matches('details')) target.open = true;
+    let opened = false;
+    if (target?.matches('details') && !target.open) { target.open = true; opened = true; }
     for (let parent = target?.parentElement; parent; parent = parent.parentElement) {
-      if (parent.matches('details')) parent.open = true;
+      if (parent.matches('details') && !parent.open) { parent.open = true; opened = true; }
     }
+    if (opened) requestAnimationFrame(() => target.scrollIntoView({ block: 'start', behavior: 'instant' }));
   };
   revealAnchor();
   window.addEventListener('hashchange', revealAnchor);
@@ -116,7 +151,7 @@ document.addEventListener('DOMContentLoaded', () => {
           button.classList.toggle('is-active', isSelected);
           button.setAttribute('aria-pressed', String(isSelected));
         });
-        document.querySelectorAll('.grant-category').forEach(category => {
+        document.querySelectorAll('#other-assistance .grant-category').forEach(category => {
           const cards = category.querySelectorAll('.scheme-card');
           let visibleCards = 0;
           cards.forEach(card => {

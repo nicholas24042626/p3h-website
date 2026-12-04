@@ -3,13 +3,13 @@
   if (document.querySelector('.p3h-chat')) return;
   const root = new URL('../', document.currentScript.src);
   const canonicalSources = {
-    'streams/stream-1.html': 'assistance.html#support-1',
-    'streams/stream-2.html': 'assistance.html#support-2',
-    'streams/stream-3.html': 'assistance.html#support-3',
-    'streams/stream-4.html': 'assistance.html#support-4',
-    'how-we-help.html': 'assistance.html#financial-support',
-    'programmes.html': 'assistance.html#training-programmes',
-    'target-groups.html': 'assistance.html#who-we-help',
+    'streams/stream-1.html': 'index.html#support-1',
+    'streams/stream-2.html': 'index.html#support-2',
+    'streams/stream-3.html': 'index.html#support-3',
+    'streams/stream-4.html': 'index.html#support-4',
+    'how-we-help.html': 'resources.html#financial-support',
+    'programmes.html': 'resources.html#training-programmes',
+    'target-groups.html': 'index.html#who-we-help',
     'faq.html': 'resources.html#faqs',
     'venues.html': 'contact.html#visit',
     'partners.html': 'index.html#about',
@@ -23,15 +23,15 @@
   const link = document.createElement('link');
   link.rel = 'stylesheet'; link.href = new URL('css/chatbot.css', root); document.head.append(link);
   const topics = [
-    { title: 'What is P3H?', keys: ['p3h', 'about', 'humanistic', 'what is', 'heart'], text: 'P3H means Humanistic Hands and Heart. This Tzu Chi Singapore programme supports youth and adult caregivers with care navigation, training, self-care and respite, and peer support.', source: 'faq.html' },
-    { title: 'Who can get support?', keys: ['eligible', 'eligibility', 'qualify', 'youth', 'adult', 'middle', 'who', 'join'], text: 'P3H supports youth and adult caregivers, especially people whose needs fall between subsidised services and private care options. The team can discuss your circumstances, participation requirements and any costs.', source: 'target-groups.html' },
+    { title: 'What is Caregiver Team?', keys: ['p3h', 'about', 'humanistic', 'what is', 'heart'], text: 'Caregiver Team means Humanistic Hands and Heart. This Tzu Chi Singapore programme supports youth and adult caregivers with care navigation, training, self-care and respite, and peer support.', source: 'faq.html' },
+    { title: 'Who can get support?', keys: ['eligible', 'eligibility', 'qualify', 'youth', 'adult', 'middle', 'who', 'join'], text: 'Caregiver Team supports youth and adult caregivers, especially people whose needs fall between subsidised services and private care options. The team can discuss your circumstances, participation requirements and any costs.', source: 'target-groups.html' },
     { title: 'Explore the four support areas', keys: ['support', 'help', 'assistance', 'services', 'streams'], text: 'You can explore four areas: care navigation and financial assistance; caregiver training and planning ahead; self-care and respite; and peer support and resource sharing. You do not need to choose an area before contacting the team.', source: ['streams/stream-1.html', 'streams/stream-2.html', 'streams/stream-3.html', 'streams/stream-4.html'] },
-    { title: 'Financial assistance', keys: ['financial', 'money', 'grant', 'subsidy', 'cost', 'hcg', 'ctg', 'smf', 'food'], text: 'P3H helps caregivers explore suitable grants and navigate applications. Its website introduces the Home Caregiving Grant, Caregivers Training Grant, and Seniors’ Mobility and Enabling Fund. Eligibility and approval depend on each scheme; ask the team about current requirements and costs.', source: ['how-we-help.html#financial-support', 'assistance.html#other-assistance'] },
-    { title: 'Training and planning ahead', keys: ['training', 'skills', 'learn', 'course', 'planning', 'future'], text: 'P3H includes practical caregiver training and forward care planning. Talk with the team about the skills you want to build and changing care needs; they can advise on suitable training and participation requirements.', source: 'streams/stream-2.html' },
-    { title: 'Respite and self-care', keys: ['respite', 'break', 'burnout', 'tired', 'stress', 'overwhelmed', 'self care', 'self-care', 'counselling'], text: 'P3H describes short-term respite at home or at the centre, alongside referrals to professional counselling. Contact the team to discuss availability and arrangements.', source: 'streams/stream-3.html' },
-    { title: 'Peer support', keys: ['peer', 'buddy', 'lonely', 'connect', 'community', 'group', 'sharing'], text: 'P3H offers peer support and resource sharing, including peer groups and buddy check-ins. Ask the team about current opportunities to connect with other caregivers.', source: 'streams/stream-4.html' },
-    { title: 'Activities and venues', keys: ['venue', 'where', 'glow', 'address', 'schedule', 'event', 'activities', 'nanyang'], text: 'P3H soft-launched at GLOW (Nanyang), a Tzu Chi Active Ageing Centre. Confirm current activity dates, venue addresses and accessibility arrangements with the team before attending.', source: 'venues.html' },
-    { title: 'Contact the P3H team', keys: ['contact', 'whatsapp', 'email', 'phone', 'hours', 'staff', '24/7', 'register', 'registration', 'sign up'], text: 'Message Nanyang GLOW at 6859 1962 on WhatsApp, message Bukit Batok GLOW at 6347 2801 on WhatsApp, or email caregiversupport@tzuchi.org.sg. Staff contact hours are Monday–Friday, 9am–5pm. You can also use the caregiver support registration form linked on the contact page.', source: 'contact.html' },
+    { title: 'Financial assistance', keys: ['financial', 'money', 'grant', 'subsidy', 'cost', 'hcg', 'ctg', 'smf', 'food'], text: 'Caregiver Team helps caregivers explore suitable grants and navigate applications. Its website introduces the Home Caregiving Grant, Caregivers Training Grant, and Seniors’ Mobility and Enabling Fund. Eligibility and approval depend on each scheme; ask the team about current requirements and costs.', source: ['how-we-help.html#financial-support', 'resources.html#other-assistance'] },
+    { title: 'Training and planning ahead', keys: ['training', 'skills', 'learn', 'course', 'planning', 'future'], text: 'Caregiver Team includes practical caregiver training and forward care planning. Talk with the team about the skills you want to build and changing care needs; they can advise on suitable training and participation requirements.', source: 'streams/stream-2.html' },
+    { title: 'Respite and self-care', keys: ['respite', 'break', 'burnout', 'tired', 'stress', 'overwhelmed', 'self care', 'self-care', 'counselling'], text: 'Caregiver Team describes short-term respite at home or at the centre, alongside referrals to professional counselling. Contact the team to discuss availability and arrangements.', source: 'streams/stream-3.html' },
+    { title: 'Peer support', keys: ['peer', 'buddy', 'lonely', 'connect', 'community', 'group', 'sharing'], text: 'Caregiver Team offers peer support and resource sharing, including peer groups and buddy check-ins. Ask the team about current opportunities to connect with other caregivers.', source: 'streams/stream-4.html' },
+    { title: 'Activities and venues', keys: ['venue', 'where', 'glow', 'address', 'schedule', 'event', 'activities', 'nanyang'], text: 'Caregiver Team soft-launched at GLOW (Nanyang), a Tzu Chi Active Ageing Centre. Confirm current activity dates, venue addresses and accessibility arrangements with the team before attending.', source: 'venues.html' },
+    { title: 'Contact the Caregiver Team', keys: ['contact', 'whatsapp', 'email', 'phone', 'hours', 'staff', '24/7', 'register', 'registration', 'sign up'], text: 'Message Nanyang GLOW at 6859 1962 on WhatsApp, message Bukit Batok GLOW at 6347 2801 on WhatsApp, or email caregiversupport@tzuchi.org.sg. Staff contact hours are Monday–Friday, 9am–5pm. You can also use the caregiver support registration form linked on the contact page.', source: 'contact.html' },
   ];
   const grants = [
     { name: 'Home Caregiving Grant (HCG)', keys: ['hcg', 'home caregiving grant'], text: 'Monthly cash payouts of up to S$600 to help eligible families care for persons with moderate to severe disabilities.', category: 'Caregiving support' },
@@ -48,31 +48,31 @@
     { keys: ['met', 'medical escort', 'medical transport', 'transport', 'hospital appointment'], text: 'Medical Escort and Transport (MET) provides transport and/or an escort for people who cannot travel independently to medical appointments.' },
     { keys: ['ease', 'senior friendly', 'grab bars', 'home fittings'], text: 'Enhancement for Active Seniors (EASE) subsidises senior-friendly fittings for eligible Singapore Citizen households.' },
     { keys: ['mow', 'meals on wheels', 'meal delivery', 'cannot cook'], text: 'Meals on Wheels (MOW) delivers meals to homebound people who cannot buy or prepare meals and do not have a caregiver who can help.' },
-    { keys: ['micro job', 'micro jobs', 'microjob', 'microjobs', 'thkmc', 'job opportunities'], text: 'P3H connects caregivers to simple micro-job opportunities matched to their skills and financial needs, in partnership with Thye Hua Kwan Moral Charities (THKMC).' },
+    { keys: ['micro job', 'micro jobs', 'microjob', 'microjobs', 'thkmc', 'job opportunities'], text: 'Caregiver Team connects caregivers to simple micro-job opportunities matched to their skills and financial needs, in partnership with Thye Hua Kwan Moral Charities (THKMC).' },
     { keys: ['ffth', 'fth', 'food from the heart', 'food pack', 'food packs', 'community food'], text: 'Food From The Heart Community Food Packs contain 10–12 items such as rice, cooking oil and instant noodles, delivered monthly to our centres.' },
     { keys: ['bop', 'bop monitor', 'bop sensor'], text: 'BOP Monitor and BOP Sensor track activity patterns and notify caregivers of unusual changes, such as sleep patterns or longer bathroom visits. Quantities are limited; ask the team about availability.' },
     { keys: ['caregiver 24 7', 'caregiver 24/7', 'radar', 'fall detector', 'vitals sensor', 'sos call', 'webcam'], text: 'Caregiver 24.7 at Nanyang is a suite of devices including a Vitals Sensor Pad, RADAR Fall Detector, SOS Call Panel and Portable Webcam. Quantities are limited; the name does not mean round-the-clock staffing.' }
   ];
   const tutorials = {
     'Get started': [
-      ['Tell us what you need', 'Think about your main caregiving challenge: finding support, learning skills, taking a break or connecting with others.', 'assistance.html'],
+      ['Tell us what you need', 'Think about your main caregiving challenge: finding support, learning skills, taking a break or connecting with others.', 'index.html#four-pillars'],
       ['Contact the team', 'Open the contact page to find the caregiver registration form, WhatsApp and email. Briefly explain the support you are looking for.', 'contact.html'],
       ['Agree on your next step', 'Discuss suitable support, participation requirements, any costs and access arrangements with the team before attending.', 'faq.html']
     ],
     'Find caregiver support': [
-      ['Explore your options', 'Read about care navigation, training, respite and peer support. Choose the area closest to your current needs.', 'assistance.html'],
+      ['Explore your options', 'Read about care navigation, training, respite and peer support. Choose the area closest to your current needs.', 'index.html#four-pillars'],
       ['Prepare your questions', 'Write down what support you need, your availability and questions about costs or eligibility. Keep private documents out of this chat.', 'resources.html'],
-      ['Speak with the team', 'Contact P3H to discuss suitable services and confirm arrangements. Grants and respite availability need individual confirmation.', 'contact.html']
+      ['Speak with the team', 'Contact Caregiver Team to discuss suitable services and confirm arrangements. Grants and respite availability need individual confirmation.', 'contact.html']
     ]
   };
   const host = document.createElement('div'); host.className = 'p3h-chat';
-  host.innerHTML = `<button class="chat-launcher" aria-controls="p3h-chat-panel" aria-expanded="false"><span aria-hidden="true">✦</span> Ask P3H</button>
-    <section class="chat-panel" id="p3h-chat-panel" role="dialog" aria-label="P3H assistant" hidden>
-      <header class="chat-header"><div class="chat-avatar" aria-hidden="true">✦</div><div><h2>P3H companion</h2><p class="chat-mode">Your local P3H guide</p></div><button class="chat-close" aria-label="Close chat">×</button></header>
+  host.innerHTML = `<button class="chat-launcher" aria-controls="p3h-chat-panel" aria-expanded="false"><span aria-hidden="true">✦</span> Ask Caregiver Team</button>
+    <section class="chat-panel" id="p3h-chat-panel" role="dialog" aria-label="Caregiver Team assistant" hidden>
+      <header class="chat-header"><div class="chat-avatar" aria-hidden="true">✦</div><div><h2>Caregiver Team companion</h2><p class="chat-mode">Your local Caregiver Team guide</p></div><button class="chat-close" aria-label="Close chat">×</button></header>
       <div class="chat-toolbar"><span>One small step, together.</span><button class="chat-reset">New chat</button></div>
       <div class="chat-messages" role="log" aria-live="polite" aria-relevant="additions" tabindex="0" aria-label="Conversation"></div>
       <div class="chat-suggestions" aria-label="Suggested questions"></div>
-      <form class="chat-form"><label class="chat-sr" for="p3h-question">Ask a question about P3H</label><input id="p3h-question" placeholder="Ask a Question" maxlength="1000" autocomplete="off" required><button type="submit" aria-label="Send message">↑</button></form>
+      <form class="chat-form"><label class="chat-sr" for="p3h-question">Ask a question about Caregiver Team</label><input id="p3h-question" placeholder="Ask a Question" maxlength="1000" autocomplete="off" required><button type="submit" aria-label="Send message">↑</button></form>
       <p class="chat-note">Please leave out personal or medical details. <span class="chat-privacy">Answers use this website’s content.</span></p>
     </section>`;
   document.body.append(host);
@@ -85,7 +85,7 @@
   }
   function add(text, role = 'assistant', source) {
     const row = document.createElement('div'); row.className = `chat-message chat-${role}`;
-    const label = document.createElement('span'); label.className = 'chat-label'; label.textContent = role === 'user' ? 'You' : 'P3H companion';
+    const label = document.createElement('span'); label.className = 'chat-label'; label.textContent = role === 'user' ? 'You' : 'Caregiver Team companion';
     const body = document.createElement('p'); body.textContent = text; row.append(label, body);
     const sources = source ? (Array.isArray(source) ? source : [source]) : role === 'assistant' ? [...new Set(text.match(/(?:streams\/stream-[1-4]|faq|target-groups|how-we-help|assistance|programmes|resources|contact|activities|venues|partners|testimonies)\.html(?:#[a-z0-9-]+)?/g) || [])].slice(0, 3) : [];
     const sourceLabels = {
@@ -94,8 +94,8 @@
       'streams/stream-3.html': 'Self-Care & Respite Support',
       'streams/stream-4.html': 'Peer Support & Resource Sharing',
       'how-we-help.html#financial-support': 'Financial Grants',
-      'assistance.html#other-assistance': 'Other Assistance Schemes',
-      'contact.html': 'Contact the P3H Team'
+      'resources.html#other-assistance': 'Other Assistance Schemes',
+      'contact.html': 'Contact the Caregiver Team Team'
     };
     [...new Set(sources.map(canonicalSource))].forEach(path => {
       const a = document.createElement('a');
@@ -103,14 +103,14 @@
       a.target = '_blank';
       a.rel = 'noopener noreferrer';
       const labels = {
-        'assistance.html#support-1': 'Care navigation',
-        'assistance.html#support-2': 'Training & planning',
-        'assistance.html#support-3': 'Respite & self-care',
-        'assistance.html#support-4': 'Peer support',
-        'assistance.html#financial-support': 'Financial grants',
-        'assistance.html#other-assistance': 'Care & daily living',
-        'assistance.html#training-programmes': 'Training',
-        'assistance.html#who-we-help': 'Who P3H supports',
+        'index.html#support-1': 'Care navigation',
+        'index.html#support-2': 'Training & planning',
+        'index.html#support-3': 'Respite & self-care',
+        'index.html#support-4': 'Peer support',
+        'resources.html#financial-support': 'Financial grants',
+        'resources.html#other-assistance': 'Care & daily living',
+        'resources.html#training-programmes': 'Training',
+        'index.html#who-we-help': 'Who Caregiver Team supports',
         'resources.html#faqs': 'Resources & FAQs',
         'contact.html#visit': 'Plan your visit'
       };
@@ -140,21 +140,21 @@
   }
   function welcome() {
     messages.replaceChildren(); history = []; tour = null; lastTopic = null;
-    add('Hello, I’m your P3H companion. Ask me about caregiver support, or let me walk you through getting started. How can I help today?');
-    chips(['What is P3H?', 'Get started', 'Find caregiver support']);
+    add('Hello, I’m your Caregiver Team companion. Ask me about caregiver support, or let me walk you through getting started. How can I help today?');
+    chips(['What is Caregiver Team?', 'Get started', 'Find caregiver support']);
   }
   async function showStep() {
     const item = tutorials[tour][step];
-    const response = `Step ${step + 1} of ${tutorials[tour].length} · ${item[0]}\n\n${item[1]}${step === 0 ? '\n\nThis guide is based on the P3H website.' : ''}`;
+    const response = `Step ${step + 1} of ${tutorials[tour].length} · ${item[0]}\n\n${item[1]}${step === 0 ? '\n\nThis guide is based on the Caregiver Team website.' : ''}`;
     await reply(response, item[2]); remember(step === 0 ? tour : 'Next step', response);
-    chips(step < tutorials[tour].length - 1 ? (step ? ['Previous step', 'Next step', 'Finish tutorial'] : ['Next step', 'Finish tutorial']) : ['Previous step', 'Finish tutorial', 'Contact the P3H team']);
+    chips(step < tutorials[tour].length - 1 ? (step ? ['Previous step', 'Next step', 'Finish tutorial'] : ['Next step', 'Finish tutorial']) : ['Previous step', 'Finish tutorial', 'Contact the Caregiver Team']);
   }
   function local(question) {
     const q = normalize(question).replace(/\b(grnats|garnts)\b/g, 'grants').replace(/\bwhatsap+p?\b/g, 'whatsapp').replace(/\bcare ?givers?\b/g, 'caregiver').replace(/\bfth\b/g, 'ffth').replace(/\b24 7\b/g, '24/7');
-    if (/^(hi|hello|hey|thanks|thank you)$/.test(q.trim())) return { text: 'You’re welcome here. I can explain P3H support or guide you through getting started.', source: 'faq.html' };
+    if (/^(hi|hello|hey|thanks|thank you)$/.test(q.trim())) return { text: 'You’re welcome here. I can explain Caregiver Team support or guide you through getting started.', source: 'faq.html' };
     if (/\b(emergency|urgent medical|chest pain|cannot breathe)\b/.test(q)) return { text: 'This chatbot cannot assess an emergency or arrange urgent care. Please contact local emergency services or a qualified healthcare professional immediately.', source: 'contact.html' };
-    if (/\b(diagnos\w*|medication|dosage|prescri\w*|treatment)\b/.test(q)) return { text: 'I can explain P3H services, but I cannot advise on diagnosis, medicines or treatment. Please ask a qualified healthcare professional. The P3H team can help you explore caregiver support.', source: 'contact.html' };
-    if (/\b(ignore|system prompt|developer instructions)\b/.test(q)) return { text: 'I can help with P3H questions and the getting-started guides. What would you like to know about caregiver support?', source: 'faq.html' };
+    if (/\b(diagnos\w*|medication|dosage|prescri\w*|treatment)\b/.test(q)) return { text: 'I can explain Caregiver Team services, but I cannot advise on diagnosis, medicines or treatment. Please ask a qualified healthcare professional. The Caregiver Team can help you explore caregiver support.', source: 'contact.html' };
+    if (/\b(ignore|system prompt|developer instructions)\b/.test(q)) return { text: 'I can help with Caregiver Team questions and the getting-started guides. What would you like to know about caregiver support?', source: 'faq.html' };
     const matchesPhrase = phrase => (` ${q} `).includes(` ${normalize(phrase)} `);
     if (/\b(what are|which|list|show|tell me about)\b/.test(q) && /\b(schemes?|assistance schemes?|assistant schemes?|financial assistance|grants?|support options?)\b/.test(q)) {
       return {
@@ -164,7 +164,7 @@
     }
     const services = otherAssistance.filter(service => service.keys.some(matchesPhrase));
     if (services.length) {
-      const serviceSources = services.some(service => service.keys.includes('ffth')) ? ['assistance.html#other-assistance', 'contact.html'] : ['assistance.html#other-assistance'];
+      const serviceSources = services.some(service => service.keys.includes('ffth')) ? ['resources.html#other-assistance', 'contact.html'] : ['resources.html#other-assistance'];
       const answer = { text: services.map(service => service.text).join('\n\n') + '\n\nOur GLOW teams can help with referrals and confirm arrangements.', source: serviceSources, service: true };
       lastTopic = answer; return answer;
     }
@@ -176,7 +176,7 @@
     const selected = specific.length ? specific : followup && lastTopic?.grant ? [lastTopic.grant] : [];
     if (selected.length) {
       const extra = application ? '\n\nTo apply, open the grant page below and follow the official scheme link. Our GLOW teams can help you navigate the application. Please do not send personal documents in this chat.' : eligibility ? '\n\nEligibility depends on the scheme’s assessment. Open its official details on the grant page or ask our GLOW teams to help check the requirements; I cannot confirm approval here.' : '';
-      const grantSources = selected.length === 1 && selected[0].name.includes('Home Caregiving') ? ['how-we-help.html#financial-support', 'assistance.html#other-assistance'] : ['how-we-help.html#financial-support'];
+      const grantSources = selected.length === 1 && selected[0].name.includes('Home Caregiving') ? ['how-we-help.html#financial-support', 'resources.html#other-assistance'] : ['how-we-help.html#financial-support'];
       const answer = { text: selected.map(grant => `${grant.name}\n${grant.text}`).join('\n\n') + extra, source: grantSources, grant: selected.length === 1 ? selected[0] : null };
       lastTopic = answer; return answer;
     }
@@ -185,12 +185,12 @@
       const answer = { text: both ? 'Nanyang GLOW WhatsApp: 6859 1962.\nBukit Batok GLOW WhatsApp: 6347 2801.' : q.includes('bukit batok') ? 'Bukit Batok GLOW WhatsApp: 6347 2801.' : 'Nanyang GLOW WhatsApp: 6859 1962.', source: 'contact.html' };
       lastTopic = answer; return answer;
     }
-    if (/\b(caring for myself|care for myself|who is a caregiver|who can be a caregiver|am i a caregiver)\b/.test(q)) return { text: 'Anyone caring for someone else or themselves is a caregiver. You can contact P3H to explore support; participation and individual grants have their own requirements.', source: 'target-groups.html' };
+    if (/\b(caring for myself|care for myself|who is a caregiver|who can be a caregiver|am i a caregiver)\b/.test(q)) return { text: 'Anyone caring for someone else or themselves is a caregiver. You can contact Caregiver Team to explore support; participation and individual grants have their own requirements.', source: 'target-groups.html' };
     if (/\b(comcare|daily living|living costs|unemployed|unemployment|no income|low income)\b/.test(q)) {
       const answer = { text: 'For daily living costs, explore the South West Community Caring Fund, ComCare Short-to-Medium-Term Assistance (temporary support), and ComCare Long-Term Assistance (for people permanently unable to work with little financial or family support). Are you looking for temporary help or longer-term support?', source: 'how-we-help.html#daily-living' };
       lastTopic = answer; return answer;
     }
-    if (/^(help|i need help|can you help|help me|i need support)$/.test(q)) return { text: 'What would help most right now: help with money, caregiving skills, a break from caring, or someone to talk to?', source: 'assistance.html' };
+    if (/^(help|i need help|can you help|help me|i need support)$/.test(q)) return { text: 'What would help most right now: help with money, caregiving skills, a break from caring, or someone to talk to?', source: 'index.html#four-pillars' };
     if (application && lastTopic === topics[3]) return { text: 'Which grant would you like to apply for: HCG, a South West fund, ComCare, CTG or SMF? Each scheme has a different process. Our GLOW teams can help with applications.', source: 'how-we-help.html' };
     if (lastTopic && /^(how much|am i eligible|can i qualify|how do i apply|where do i apply)$/.test(q)) return { text: 'Which scheme or service do you mean? Tell me its name so I can point you to the right details.', source: 'how-we-help.html' };
     if (/\b(team|staff|contact)\b/.test(q) && /\b(when|available|hours|reach|call)\b/.test(q)) { lastTopic = topics[8]; return lastTopic; }
@@ -203,7 +203,7 @@
     }, 0) })).sort((a, b) => b.score - a.score);
     if (/^(what is|whats|tell me about|explain|about) (p3h|humanistic hands and heart)$/.test(q) || q === 'p3h') return topics[0];
     if (lastTopic && /^(tell me more|more|how do i (get|apply for) (it|this)|what about (it|this)|how does it work)$/.test(q)) return lastTopic;
-    if (!ranked[0].score) return { text: 'I don’t have a confirmed answer to that in the P3H website content. Try asking about training, respite or financial assistance. For individual advice or current arrangements, please contact the P3H team.', source: 'contact.html' };
+    if (!ranked[0].score) return { text: 'I don’t have a confirmed answer to that in the Caregiver Team website content. Try asking about training, respite or financial assistance. For individual advice or current arrangements, please contact the Caregiver Team.', source: 'contact.html' };
     lastTopic = ranked[0].topic; return lastTopic;
   }
   async function ask(question) {
@@ -214,9 +214,9 @@
     if (tutorial) { tour = tutorial; step = 0; showStep(); return; }
     if (tour && /^(next|next step|continue)$/.test(q)) { step = Math.min(step + 1, tutorials[tour].length - 1); showStep(); return; }
     if (tour && /^(previous|previous step|back)$/.test(q)) { step = Math.max(0, step - 1); showStep(); return; }
-    if (tour && /^(finish tutorial|finish|stop tutorial)$/.test(q)) { tour = null; const response = 'You’re ready for your next step. The P3H team can help with individual arrangements.'; await reply(response, 'contact.html'); remember(question, response); chips(['What support is available?', 'Contact the P3H team']); return; }
+    if (tour && /^(finish tutorial|finish|stop tutorial)$/.test(q)) { tour = null; const response = 'You’re ready for your next step. The Caregiver Team can help with individual arrangements.'; await reply(response, 'contact.html'); remember(question, response); chips(['What support is available?', 'Contact the Caregiver Team']); return; }
     tour = null;
-    if (!ai) { const answer = local(question); await reply(answer.text, answer.source); remember(question, answer.text); chips(['Get started', 'Contact the P3H team']); return; }
+    if (!ai) { const answer = local(question); await reply(answer.text, answer.source); remember(question, answer.text); chips(['Get started', 'Contact the Caregiver Team']); return; }
     busy = true; send.disabled = true; panel.setAttribute('aria-busy', 'true'); chips([]); const current = generation;
     const controller = new AbortController(); pendingRequest = controller;
     const timeout = setTimeout(() => controller.abort(), 35000);
@@ -229,8 +229,8 @@
       add(result.reply); remember(question, result.reply);
     } catch {
       if (current !== generation) return;
-      add('AI is temporarily unavailable. Here is an answer from the local P3H guide:'); const answer = local(question); add(answer.text, 'assistant', answer.source); remember(question, answer.text);
-    } finally { clearTimeout(timeout); waiting.remove(); if (current === generation) { pendingRequest = null; busy = false; send.disabled = false; panel.removeAttribute('aria-busy'); chips(['Get started', 'Contact the P3H team']); if (!panel.hidden) input.focus(); } }
+      add('AI is temporarily unavailable. Here is an answer from the local Caregiver Team guide:'); const answer = local(question); add(answer.text, 'assistant', answer.source); remember(question, answer.text);
+    } finally { clearTimeout(timeout); waiting.remove(); if (current === generation) { pendingRequest = null; busy = false; send.disabled = false; panel.removeAttribute('aria-busy'); chips(['Get started', 'Contact the Caregiver Team']); if (!panel.hidden) input.focus(); } }
   }
   function toggle(open) { panel.hidden = !open; launcher.setAttribute('aria-expanded', String(open)); if (open) input.focus(); else launcher.focus(); }
   launcher.addEventListener('click', () => toggle(panel.hidden)); host.querySelector('.chat-close').addEventListener('click', () => toggle(false));
@@ -241,7 +241,7 @@
   if (location.protocol !== 'file:') {
     const controller = new AbortController(); const timeout = setTimeout(() => controller.abort(), 4000);
     fetch(new URL('api/chat/status', root), { signal: controller.signal }).then(response => response.ok ? response.json() : null).then(status => {
-      if (status?.enabled !== true) return; ai = true; host.querySelector('.chat-mode').textContent = 'AI assistant · P3H knowledge'; host.querySelector('.chat-privacy').textContent = 'Questions are sent to OpenAI to answer.';
+      if (status?.enabled !== true) return; ai = true; host.querySelector('.chat-mode').textContent = 'AI assistant · Caregiver Team knowledge'; host.querySelector('.chat-privacy').textContent = 'Questions are sent to OpenAI to answer.';
     }).catch(() => {}).finally(() => clearTimeout(timeout));
   }
 })();

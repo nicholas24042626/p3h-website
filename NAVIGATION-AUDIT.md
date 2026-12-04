@@ -1,5 +1,7 @@
 # P3H navigation audit and implementation
 
+Current structure (4 December 2026): the Caregiver support page has been removed. Home emphasises the four pillars. Your journey is the dedicated starting-stage chooser and guide. Resources owns grants, care services and training. The tables below record the earlier navigation audit; see README.md and tools/Sync-Layout.ps1 for the current routing.
+
 Reviewed 12 November 2026. Scope: all 16 public HTML routes; header, footer and body links; support and grant filters; activity carousels; FAQs; chatbot answers, tutorials and source links; associated CSS; local preview/API scripts; and existing regression fixtures. Test pages are developer tools, not public navigation destinations. Documents and images are retained as content assets.
 
 This repository is the public caregiver information website. It contains no authenticated staff application, dashboard, Administration, Settings, analytics or social media management. Those example features were not added. Home remains the consistent starting point.

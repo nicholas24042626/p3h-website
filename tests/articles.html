@@ -62,12 +62,12 @@
   check('Unsafe upstream links are rejected in favour of the safe fallback', !doc.querySelector('a[href^="javascript:"]') && calls.some(call => call.path.endsWith('/carershub-articles.json')));
   mode = 'offline'; doc = await load();
   check('Total outage gives a useful message without invented stories', doc.querySelectorAll('.article-card').length === 0 && doc.querySelector('#article-status').textContent.includes('temporarily unavailable'));
-  await new Promise(resolve => { frame.onload = resolve; frame.src = '../resources.html?lang=en#latest-articles'; });
+  await new Promise(resolve => { frame.onload = resolve; frame.src = '../caregiver-resources.html#latest-articles'; });
   doc = frame.contentDocument;
   await waitFor(() => doc.querySelectorAll('.article-thumbnail').length === 3);
   doc.querySelectorAll('.article-thumbnail').forEach(image => { image.loading = 'eager'; });
   await waitFor(() => [...doc.querySelectorAll('.article-thumbnail')].length === 3 && [...doc.querySelectorAll('.article-thumbnail')].every(image => image.complete && image.naturalWidth > 0));
-  check('All three real publisher thumbnails load on Resources', [...doc.querySelectorAll('.article-thumbnail')].every(image => image.naturalWidth > 0));
+  check('All three real publisher thumbnails load on Other Caregiver Resources', [...doc.querySelectorAll('.article-thumbnail')].every(image => image.naturalWidth > 0));
   out.textContent = `${checks.length} live article browser checks passed.\n${checks.join('\n')}`; document.body.dataset.complete = 'true';
 })().catch(error => { document.querySelector('#results').textContent += `\nFAIL: ${error.stack}`; });
 </script></body></html>

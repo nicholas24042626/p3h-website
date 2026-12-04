@@ -40,7 +40,7 @@
     const response = await fetch(new URL(path, root), {
       method: payload === undefined ? 'GET' : 'POST',
       credentials: 'same-origin', cache: 'no-store',
-      headers: payload === undefined ? {} : { 'Content-Type': 'application/json', 'X-P3H-Request': 'staff' },
+      headers: payload === undefined ? {} : { 'Content-Type': 'application/json', 'X-Caregiver Team-Request': 'staff' },
       body: payload === undefined ? undefined : JSON.stringify(payload)
     });
     let data;

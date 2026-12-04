@@ -31,8 +31,8 @@
   let doc = await load('index.html?lang=en');
   frame.contentWindow.localStorage.removeItem('p3h-language');
   doc = await load('index.html');
-  check('First visit defaults to English', doc.documentElement.lang === 'en-SG' && doc.querySelector('h1').textContent.includes('You care for others.'));
-  for (const page of ['index.html', 'assistance.html', 'activities.html', 'eligibility.html', 'resources.html', 'contact.html', 'caregiving-journey.html']) {
+  check('First visit defaults to English', doc.documentElement.lang === 'en-SG' && doc.querySelector('h1').textContent.includes('Four pillars of care.'));
+  for (const page of ['index.html', 'activities.html', 'eligibility.html', 'resources.html', 'contact.html', 'caregiving-journey.html', 'tzuchi-resources.html']) {
     doc = await load(`${page}?lang=en`);
     const texts = [], attrs = [];
     const walker = doc.createTreeWalker(doc.body, frame.contentWindow.NodeFilter.SHOW_TEXT);
@@ -57,6 +57,7 @@
     check(`${page}: translated accessible labels and metadata`, untranslatedAttrs.length === 0, [...new Set(untranslatedAttrs)].join('\n'));
     check(`${page}: one shared language switch`, doc.querySelectorAll('[data-language-button]').length === 2);
     check(`${page}: Chinese language and title`, doc.documentElement.lang === 'zh-Hans-SG' && doc.title !== englishTitle);
+    if (page === 'index.html') check('Home title uses the translated Caregiver Team name', doc.title === '首页 | 看护者支持团队');
     check(`${page}: active button and keyboard focus`, switchButton.getAttribute('aria-pressed') === 'true' && doc.activeElement === switchButton);
     const internalLinks = [...doc.querySelectorAll('a[href]')].filter(link => link.origin === frame.contentWindow.location.origin && link.pathname.endsWith('.html') && !link.getAttribute('href').startsWith('#'));
     check(`${page}: internal links carry Chinese`, internalLinks.every(link => new URL(link.href).searchParams.get('lang') === 'zh'));
@@ -82,8 +83,8 @@
   doc = await load('resources.html?lang=en');
   check('Explicit English link overrides saved Chinese', doc.documentElement.lang === 'en-SG');
   doc = await load('streams/stream-3.html?lang=zh');
-  check('Compatibility route translates and retains support section', doc.documentElement.lang === 'zh-Hans-SG' && !doc.querySelector('#support-options').hidden && doc.querySelector('#support-3').open);
-  check('Nested route loads translation assets', !!frame.contentWindow.P3HChinese && doc.querySelector('h1').textContent === '看护者支持');
+  check('Compatibility route translates and retains its pillar', doc.documentElement.lang === 'zh-Hans-SG' && doc.querySelectorAll('.pillar-card').length === 4 && doc.querySelector('#support-3').getClientRects().length > 0);
+  check('Nested route loads translation assets', !!frame.contentWindow.P3HChinese && doc.querySelector('#pillars-heading').textContent === '我们的服务：四大支持支柱');
   frame.contentWindow.localStorage.removeItem('p3h-language');
   document.querySelector('#results').textContent = results.join('\n') + `\n\n${results.filter(result => result.startsWith('PASS')).length}/${results.length} passed`;
   document.title = results.some(result => result.startsWith('FAIL')) ? 'FAIL: P3H languages' : 'PASS: P3H languages';

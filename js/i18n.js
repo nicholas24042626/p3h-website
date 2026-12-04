@@ -51,7 +51,7 @@
       }
       for (const [element, name, original] of attributes) element.setAttribute(name, translate(original));
       document.querySelectorAll('[data-language]').forEach(element => { element.hidden = element.dataset.language !== language; });
-      document.title = language === 'zh' ? `${translate(englishTitle.split(' | ')[0])} | P3H` : englishTitle;
+      document.title = language === 'zh' ? `${translate(englishTitle.split(' | ')[0])} | ${translate('Caregiver Team')}` : englishTitle;
       buttons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.languageButton === language)));
       document.querySelectorAll('[data-site-language-controls]').forEach(control => { control.hidden = false; });
       // Carry the language in internal links as well as storage, including new tabs

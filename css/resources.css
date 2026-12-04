@@ -1,4 +1,6 @@
 .resource-list { padding-left: 1.2rem; }
+.resource-catalog > .catalog-body { padding-top: .5rem; }
+.resource-catalog .grid { margin-top: var(--space-3); }
 .carershub-news { background: #faf8f6; }
 .carershub-news .section-heading > p { max-width: 48rem; }
 .carershub-news .article-card { gap: var(--space-2); }
@@ -11,3 +13,6 @@
 .articles-browse { margin: var(--space-3) 0 0; }
 #article-status:not(:empty) { margin-bottom: var(--space-3); }
 #latest-article-cards:empty { display: none; }
+.resource-cards > .card { display: flex; flex-direction: column; align-items: flex-start; min-width: 0; }
+.resource-cards > .card > .button:last-child { margin-top: auto; }
+.resource-cards > .card > p:last-of-type { margin-bottom: var(--space-3); }

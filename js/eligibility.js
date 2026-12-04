@@ -55,7 +55,7 @@
         test(permanent, 'A professional assessment must confirm permanent help needs.'),
         test(means, 'AIC checks household income per person up to S$4,800, or the home’s annual value for a household with no income. Confirm the S$21,000 annual-value boundary with AIC.'),
         test(active, 'If you are preparing to care, ask about applying when the assessed care needs arise.')
-      ], 'Ask AIC or P3H about the required care assessment and formal means-test.'),
+      ], 'Ask AIC or Caregiver Team about the required care assessment and formal means-test.'),
       scheme('ctg', 'Caregivers Training Grant (CTG)', 'Helps caregivers attend approved courses to build practical skills.', [
         test(national, 'The care recipient must be a Singapore Citizen or Permanent Resident.'),
         test(either([age65, disabilityRoute]), 'The care recipient must be 65 or older, or meet AIC’s disability or qualifying-scheme criteria. Ask about the assessment route if younger.'),
@@ -71,19 +71,19 @@
     ];
     const resources = [];
     const resource = (id, title, why, next, url, status = 'resource') => resources.push({ id, title, why, next, url, status, checks: [] });
-    resource('journey', p.role === 'preparing' ? 'Preparing for caregiving' : 'Caregiving guidance', p.role === 'preparing' ? 'You are planning ahead for a possible caring role.' : 'Find practical guidance for your stage of care.', 'Start with the guide and note the questions you want to discuss with P3H.', p.role === 'preparing' ? 'caregiving-journey.html#preparing' : 'caregiving-journey.html#caring-now');
-    if (p.role !== 'self' && knownAge(p.caregiverAge) && p.caregiverAge < 21) resource('young', 'Guidance for young caregivers', 'Your own study, work, friendships and wellbeing matter too.', 'Explore age-appropriate guidance and ask a trusted adult or the P3H team for support.', 'caregiving-journey.html#young-caregivers');
+    resource('journey', p.role === 'preparing' ? 'Preparing for caregiving' : 'Caregiving guidance', p.role === 'preparing' ? 'You are planning ahead for a possible caring role.' : 'Find practical guidance for your stage of care.', 'Start with the guide and note the questions you want to discuss with Caregiver Team.', p.role === 'preparing' ? 'caregiving-journey.html#preparing' : 'caregiving-journey.html#caring-now');
+    if (p.role !== 'self' && knownAge(p.caregiverAge) && p.caregiverAge < 21) resource('young', 'Guidance for young caregivers', 'Your own study, work, friendships and wellbeing matter too.', 'Explore age-appropriate guidance and ask a trusted adult or the Caregiver Team for support.', 'caregiving-journey.html#young-caregivers');
     if (p.difficulty === 'yes' || needs.has('money') || ['low', 'none'].includes(p.income) || ['looking', 'temporary', 'permanent'].includes(p.work)) {
       resource('comcare', 'ComCare and Social Service Office support', 'Your answers suggest checking help with household costs.', 'Ask an SSO to assess your whole household situation. Income benchmarks are not an automatic exclusion.', sources.comcare, 'review');
     }
     if (p.district === 'southwest' && (needs.has('money') || p.difficulty === 'yes' || !needs.size)) {
       resource('southwest', 'South West Caregiver Support Fund', 'You live in South West District and may want help with caregiving costs.', 'Ask the CDC to check living together, citizenship, income or Blue CHAS status, and ADL or certified-disability evidence.', sources.southwest, 'review');
     }
-    if (needs.has('respite')) resource('respite', 'Self-care and respite support', 'You would like a break from caregiving.', 'Discuss suitable respite and current availability with P3H.', 'assistance.html#support-3');
-    if (needs.has('community')) resource('community', 'Peer support and counselling referrals', 'You asked for emotional or peer support.', 'Ask P3H about available peer groups and professional counselling referrals.', 'assistance.html#support-4');
-    if (needs.has('training') || p.role === 'preparing') resource('training', 'Caregiver training and planning', 'Practical skills can help you prepare for daily care.', 'Explore training options even if CTG needs further checking.', 'assistance.html#training-programmes');
+    if (needs.has('respite')) resource('respite', 'Self-care and respite support', 'You would like a break from caregiving.', 'Discuss suitable respite and current availability with Caregiver Team.', 'index.html#support-3');
+    if (needs.has('community')) resource('community', 'Peer support and counselling referrals', 'You asked for emotional or peer support.', 'Ask Caregiver Team about available peer groups and professional counselling referrals.', 'index.html#support-4');
+    if (needs.has('training') || p.role === 'preparing') resource('training', 'Caregiver training and planning', 'Practical skills can help you prepare for daily care.', 'Explore training options even if CTG needs further checking.', 'resources.html#training-programmes');
     if (needs.has('disability') || p.disability === 'yes') resource('disability', 'Enabling Guide', 'You asked about disability support or reported a certified disability.', 'Explore disability services and caregiver resources through SG Enable’s Enabling Guide.', 'https://www.enablingguide.sg/');
-    resource('directory', 'Caregiver resource directory', 'Explore more services if these schemes do not fit your situation.', 'Search by topic and ask the P3H team which services may suit you.', 'caregiver-resources.html');
+    resource('directory', 'Caregiver resource directory', 'Explore more services if these schemes do not fit your situation.', 'Search by topic and ask the Caregiver Team which services may suit you.', 'caregiver-resources.html');
     return { adl, schemes, resources };
   }
   window.P3HEligibility = { recommend, summariseADLs, sources };

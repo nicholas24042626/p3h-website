@@ -1,5 +1,21 @@
 /* Photo-led caregiver hub: P3H branding with clear paths into support. */
 body[data-page="home"] { background: #fff; }
+.pillar-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--grid-gap); align-items: stretch; }
+.pillar-card { display: flex; flex-direction: column; min-width: 0; border: 1px solid var(--line); border-radius: 20px; overflow: hidden; background: white; box-shadow: 0 5px 20px #49352c08; }
+.pillar-photo { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+#support-3 .pillar-photo { object-position: center 65%; }
+.pillar-copy { display: flex; flex-direction: column; flex: 1; align-items: flex-start; gap: var(--space-2); padding: var(--card-padding); }
+.pillar-copy > * { margin-block: 0; }
+.pillar-copy > h3 { font-size: 1.35rem; line-height: 1.4; }
+.pillar-description { color: var(--muted); }
+.pillar-details { width: 100%; }
+.pillar-details > summary { color: var(--orange-dark); cursor: pointer; font-weight: 600; padding-block: .5rem; }
+.pillar-details > div { padding-top: var(--space-2); }
+.pillar-details h3 { font-size: 1.125rem; margin-bottom: .5rem; }
+.pillar-copy > .button:last-child { margin-top: auto; }
+.home-pillars .section-heading { max-width: 50rem; }
+.home-pillars .section-heading > p { max-width: 48rem; }
+@media (max-width: 760px) { .pillar-grid { grid-template-columns: 1fr; } }
 .home-section { padding: 5rem 0; }
 .home-section h2 { font-size: clamp(1.8rem, 3vw, 2.65rem); line-height: 1.2; }
 .home-section .eyebrow, .home-banner .eyebrow { font-size: .875rem; letter-spacing: .11em; }
@@ -50,6 +66,7 @@ body[data-page="home"] { background: #fff; }
 .home-activity div > span { margin-top: auto; padding-top: .5rem; color: #9b4318; font-size: .875rem; text-decoration: underline; text-underline-offset: .25em; }
 .home-mission { background: #faf8f6; }
 .mission-layout { display: grid; grid-template-columns: 1.25fr 1fr; gap: 5rem; align-items: center; }
+body[data-page="home"]:not([data-legacy-route]) .home-mission .mission-layout { grid-template-columns: minmax(0, 1fr); max-width: 55rem; }
 .mission-layout > div > p:not(.eyebrow) { color: var(--muted); }
 .mission-purpose { border-left: 2px solid #efc5a5; padding: .5rem 0 .5rem 3rem; }
 .mission-purpose p { font-size: 1.125rem; margin-bottom: 0; }
@@ -81,3 +98,7 @@ body[data-page="home"] .audience-disclosure { margin-top: 0; }
  .path-card.button { width: 100%; padding: 1.75rem; }
  .home-contact .button { width: 100%; text-align: center; }
 }
+.partner-logos { display: flex; align-items: center; flex-wrap: wrap; gap: 1rem; min-height: 6rem; margin-bottom: 1rem; }
+.partner-logos img { display: block; width: auto; max-width: 100%; height: auto; max-height: 5rem; object-fit: contain; }
+.partner-logos img + img { max-width: 45%; }
+.partner-grid > .card { min-width: 0; }

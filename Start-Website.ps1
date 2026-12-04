@@ -52,7 +52,13 @@ try {
             $type = 'text/plain; charset=utf-8'
             $route = ($parts[1] -split '\?')[0]
             $extraHeaders = ''
-            if ($route -eq '/api/articles' -and $parts[0] -in @('GET', 'HEAD')) {
+            if ($route -eq '/assistance.html' -and $parts[0] -in @('GET', 'HEAD')) {
+                $status = '301 Moved Permanently'
+                $language = [regex]::Match($parts[1], '(?:\?|&)lang=(en|zh)(?:&|$)').Groups[1].Value
+                $destination = '/index.html' + $(if ($language) { '?lang=' + $language } else { '' })
+                $extraHeaders = "Location: $destination`r`n"
+                $body = [Text.Encoding]::UTF8.GetBytes('Caregiver support is now on Home and Resources.')
+            } elseif ($route -eq '/api/articles' -and $parts[0] -in @('GET', 'HEAD')) {
                 $type = 'application/json; charset=utf-8'
                 $feed = Get-P3HLatestArticles -State $articleState
                 if ($feed.status -eq 'unavailable') { $status = '503 Service Unavailable' }
