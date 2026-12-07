@@ -18,6 +18,10 @@
   check('Collection content is absent from Resources and FAQs', !doc.querySelector('#tzu-chi-resources') && !doc.querySelector('#latest-articles') && !doc.querySelector('a[href$="p3h-caregiver-support.pdf"]') && !doc.querySelector('.resource-card'));
   doc = await load('tzuchi-resources.html?lang=en');
   check('Tzu Chi resources have their own page', doc.querySelector('h1').textContent === 'Tzu Chi Caregiver Resources');
+  check('Tzu Chi locations are organised into four categories', doc.querySelectorAll('.tzu-chi-category').length === 4);
+  check('All 19 requested locations and services are listed', doc.querySelectorAll('.tzu-chi-location-list a').length === 19);
+  check('Category shortcuts reach their matching sections', [...doc.querySelectorAll('.directory-shortcuts a')].every(link => doc.querySelector(new URL(link.href).hash)?.classList.contains('tzu-chi-category')));
+  check('Physio uses its dedicated service page', !!doc.querySelector('.tzu-chi-location-list a[href="https://www.tzuchi.org.sg/en/our-missions/medicine/tzu-chi-physio-service/"]'));
   check('Tzu Chi section contains the guide, standee and exercise resources', doc.querySelectorAll('#tzu-chi-resources article').length === 6 && !!doc.querySelector('#tzu-chi-resources a[href$=".pdf"]'));
   check('Carers Hub is not presented as a Tzu Chi resource', !doc.querySelector('#tzu-chi-resources a[href*="carershub"]') && !doc.querySelector('#latest-articles'));
   doc = await load('contact.html?lang=en');

@@ -1,4 +1,16 @@
 .resource-list { padding-left: 1.2rem; }
+.tzu-chi-directory { background: #faf8f6; }
+.directory-shortcuts { display: flex; flex-wrap: wrap; gap: .75rem; margin-block: var(--space-3); }
+.directory-shortcuts a { display: inline-flex; align-items: center; min-height: 44px; padding: .65rem 1rem; border: 1px solid var(--line); border-radius: 8px; background: white; color: var(--orange-dark); font-weight: 600; }
+.tzu-chi-category-grid { align-items: stretch; }
+.tzu-chi-category h3 { margin: 0; font-size: 1.25rem; line-height: 1.4; }
+.tzu-chi-location-list { list-style: none; padding: 0; margin: var(--space-2) 0 0; width: 100%; }
+.tzu-chi-location-list li { border-bottom: 1px solid var(--line); padding-block: .5rem; }
+.tzu-chi-location-list li:last-child { border-bottom: 0; }
+.tzu-chi-location-list a { display: flex; align-items: center; min-height: 44px; font-weight: 600; line-height: 1.5; overflow-wrap: anywhere; }
+.location-note { display: block; color: var(--muted); font-size: .9375rem; margin-bottom: .5rem; }
+.directory-source { margin-block: var(--space-3) 0; }
+@media (max-width: 760px) { .tzu-chi-category-grid { grid-template-columns: minmax(0, 1fr); } }
 .resource-catalog > .catalog-body { padding-top: .5rem; }
 .resource-catalog .grid { margin-top: var(--space-3); }
 .carershub-news { background: #faf8f6; }
