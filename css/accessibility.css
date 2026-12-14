@@ -24,8 +24,6 @@ button { font: inherit; }
 .journey-start { background: #faf8f6; }
 .journey-start .section-heading { max-width: 46rem; }
 .journey-card { display: flex; flex-direction: column; align-items: flex-start; border-top: 4px solid #bd6b3c; }
-.journey-card:nth-child(2) { border-top-color: #52745f; }
-.journey-card:nth-child(3) { border-top-color: #80709a; }
 .journey-card h3 { margin-top: 0; }
 .journey-card .button { margin-top: auto; }
 .journey-young { margin-top: var(--grid-gap); border-top: 4px solid #bd6b3c; }
@@ -45,7 +43,7 @@ html[lang="zh-Hans-SG"] h1, html[lang="zh-Hans-SG"] h2, html[lang="zh-Hans-SG"] 
 .journey-section li + li { margin-top: .75rem; }
 .journey-section h3 { margin-top: 1.75rem; }
 .journey-layout { display: grid; grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr); align-items: start; }
-.journey-next { background: #f4f7f4; border: 1px solid #c7d7ca; border-radius: 14px; }
+.journey-next { background: var(--peach); border: 1px solid var(--line); border-radius: 14px; }
 .journey-next h3 { margin-top: 0; }
 .journey-next .button { white-space: normal; }
 .journey-next p:last-child { margin-bottom: 0; }
@@ -66,7 +64,7 @@ html[lang="zh-Hans-SG"] h1, html[lang="zh-Hans-SG"] h2, html[lang="zh-Hans-SG"] 
   @page { margin: 16mm; }
   html { font-size: 11pt; }
   body { color: #000; background: #fff; }
-  .site-header, .reading-tools, .site-footer, .home-shortcuts, .language-options, .journey-nav, .workspace-nav, .skip-link { display: none !important; }
+  .site-header, .reading-tools, .site-footer, .language-options, .journey-nav, .workspace-nav, .skip-link { display: none !important; }
   .container, .header-inner { width: 100%; max-width: none; }
   .section, .home-section, .journey-section, .page-hero, .journey-start { padding: 1rem 0; background: #fff; }
   .journey-layout, .grid, .path-grid, .mission-layout { display: block; }

@@ -27,12 +27,12 @@
     const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
     while (walker.nextNode()) {
       const node = walker.currentNode;
-      if (!normalise(node.nodeValue) || node.parentElement.closest('script, style, noscript, [data-language], [data-language-button], [data-i18n-dynamic]')) continue;
+      if (!normalise(node.nodeValue) || node.parentElement.closest('script, style, noscript, [data-language], [data-language-button], [data-i18n-dynamic], [translate="no"]')) continue;
       text.push([node, node.nodeValue]);
     }
     const attributes = [];
     for (const element of document.querySelectorAll('[alt], [aria-label], [aria-roledescription], [title], meta[name="description"]')) {
-      if (element.closest('[data-language], [data-language-button]')) continue;
+      if (element.closest('[data-language], [data-language-button], [translate="no"]')) continue;
       for (const name of ['alt', 'aria-label', 'aria-roledescription', 'title', 'content']) {
         if (element.hasAttribute(name)) attributes.push([element, name, element.getAttribute(name)]);
       }

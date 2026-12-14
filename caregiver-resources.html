@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-SG">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -11,6 +11,7 @@
 <link rel="stylesheet" href="css/refinements.css">
 <meta name="description" content="Caring for someone is a lot. Find support groups, training, counselling, financial help and respite in Singapore, gathered from Carers Hub.">
 <link rel="canonical" href="caregiver-resources.html">
+<link rel="stylesheet" href="css/accessibility.css">
 </head>
 <body data-page="resources">
 <a class="skip-link" href="#main">Skip to content</a>
@@ -29,16 +30,24 @@
 <li><a class="nav-contact" data-page-link="contact" href="contact.html">Contact</a></li></ul></nav>
 </div>
 </header>
-<main id="main"><section class="page-hero"><div class="container"><p class="eyebrow">External resources &middot; Carers Hub</p><h1>Other Caregiver Resources</h1><p>Caring for someone takes a lot out of you, and finding the right help shouldn&rsquo;t add to it. Here are services other caregivers in Singapore turn to &mdash; people to talk to, training that builds your confidence, financial help, and a chance to rest &mdash; gathered from Carers Hub, with two IMDA digital-access schemes included. Each link takes you straight to that organisation&rsquo;s website.</p></div></section><section class="section"><div class="container grid grid-2 resource-cards"><article class="card"><p class="eyebrow">External resource · Home Nursing Foundation</p><h2>Carers Hub</h2><p>Find practical caregiving articles, community discussions and self-assessment tools to support your caregiving journey.</p><a class="button button-secondary" href="https://www.carershub.sg/">Visit Carers Hub</a></article><article class="card"><p class="eyebrow">Caregiver directory</p><h2>Find other caregiver resources</h2><p>Browse the directory below by keyword or category to find support that suits your needs.</p><a class="button button-secondary" href="#resource-search">Search the directory</a></article></div></section><section class="section carershub-news" id="latest-articles" aria-labelledby="latest-articles-heading"><div class="container">
+<aside class="reading-tools" aria-label="Reading options"><div class="container reading-tools-inner">
+<div class="language-options" data-site-language-controls hidden role="group" aria-label="Website language"><button type="button" data-language-button="en" lang="en-SG" aria-pressed="true">English</button><button type="button" data-language-button="zh" lang="zh-Hans-SG" aria-pressed="false">&#20013;&#25991;</button></div>
+<div class="reading-controls" data-reading-controls hidden><span>Text size</span><button type="button" data-size-action="decrease"><span aria-hidden="true">&#8722;</span><span class="sr-only" data-language="en" lang="en">Decrease text size</span><span class="sr-only" data-language="zh" hidden lang="zh-Hans-SG">&#32553;&#23567;&#23383;&#21495;</span></button><button type="button" data-size-action="increase"><span aria-hidden="true">+</span><span class="sr-only" data-language="en" lang="en">Increase text size</span><span class="sr-only" data-language="zh" hidden lang="zh-Hans-SG">&#25918;&#22823;&#23383;&#21495;</span></button><button type="button" data-size-reset>Reset to default</button></div>
+</div></aside>
+<main id="main"><section class="page-hero"><div class="container"><p class="eyebrow">External resources &middot; Carers Hub</p><h1>Other Caregiver Resources</h1><p>Caring for someone takes a lot out of you, and finding the right help shouldn&rsquo;t add to it. Here are services other caregivers in Singapore turn to &mdash; people to talk to, training that builds your confidence, financial help, and a chance to rest &mdash; gathered from Carers Hub, with two IMDA digital-access schemes included. Each link takes you straight to that organisation&rsquo;s website.</p>
+<div class="button-row page-jumps"><a class="button" href="#resource-search">Search the directory</a><a class="button button-secondary" href="#latest-articles">Latest caregiver articles</a></div>
+</div></section><section class="section"><div class="container grid grid-2 resource-cards"><article class="card"><p class="eyebrow">External resource · Home Nursing Foundation</p><h2>Carers Hub</h2><p>Find practical caregiving articles, community discussions and self-assessment tools to support your caregiving journey.</p><a class="button button-secondary" href="https://www.carershub.sg/">Visit Carers Hub</a></article><article class="card"><p class="eyebrow">Caregiver directory</p><h2>Find other caregiver resources</h2><p>Browse the directory below by keyword or category to find support that suits your needs.</p><a class="button button-secondary" href="#resource-search">Search the directory</a></article></div></section><section class="section carershub-news" id="latest-articles" aria-labelledby="latest-articles-heading"><div class="container">
 <div class="section-heading"><p class="eyebrow">Carers Hub · Singapore</p><h2 id="latest-articles-heading">Latest caregiver articles</h2><p>The three most recently published articles from Carers Hub, a Singapore caregiver resource platform.</p><p>Article titles stay in their original language. Read the full articles on Carers Hub.</p></div>
 <p id="article-status" class="review-note" role="status" aria-live="polite" data-i18n-dynamic></p>
 <div id="latest-article-cards" class="grid grid-3" aria-label="Latest Carers Hub articles" data-i18n-dynamic></div>
 <noscript><p>Enable JavaScript for automatically updated article links, or browse Carers Hub directly.</p></noscript>
 <p class="articles-browse"><a href="https://www.carershub.sg/articles" target="_blank" rel="noopener noreferrer">Browse all Carers Hub articles</a></p>
 </div></section><section class="section"><div class="container">
+<div class="directory-filters">
 <div class="resource-search">
 <label for="resource-search">Search resources</label>
-<input type="search" id="resource-search" placeholder="Search resources" autocomplete="off">
+<input type="search" id="resource-search" aria-describedby="directory-language" autocomplete="off">
+<p id="directory-language" class="review-note">Directory listings are in English. Search using English keywords.</p>
 </div>
 <div class="resource-filter-row">
 <label for="resource-category">Filter by category</label>
@@ -60,11 +69,12 @@
 <option value="work-employment">Work &amp; Employment Support &middot; 5</option>
 </select>
 </div>
-<p class="contact-note" id="resource-status" role="status">Showing all 94 resources in 14 categories.</p>
+<p class="contact-note" id="resource-status" role="status" data-i18n-dynamic>Showing all 94 resources in 14 categories.</p>
+</div>
 <section class="resource-category" id="cat-healthy-ageing" data-category="healthy-ageing" aria-labelledby="heading-healthy-ageing">
 <h2 id="heading-healthy-ageing">Healthy Ageing <span class="resource-count">8</span></h2>
 <div class="grid grid-2 resource-grid">
-<article class="card resource-card" data-search="aic (agency for integrated care) active ageing centres find active ageing centres near you offering social activities, health programs, and community engagement for seniors.">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="aic (agency for integrated care) active ageing centres find active ageing centres near you offering social activities, health programs, and community engagement for seniors.">
 <div class="resource-logo"><img src="https://www.carershub.sg/frontend/web/cache/2397/87x58/AIC-MainLogoRGB1776739173.jpg" alt="" loading="lazy" onerror="this.parentElement.remove()"></div>
 <div class="resource-card-body">
 <p class="eyebrow">AIC (Agency for Integrated Care)</p>
@@ -73,7 +83,7 @@
 <a href="https://www.aic.sg/Care-Services/Active-Ageing-Centres" target="_blank" rel="noopener noreferrer">Visit website &rarr;</a>
 </div>
 </article>
-<article class="card resource-card" data-search="age well sg age well sg a one-stop resource for seniors and caregivers, offering practical guides on healthy ageing, community support, and active living in singapore.">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="age well sg age well sg a one-stop resource for seniors and caregivers, offering practical guides on healthy ageing, community support, and active living in singapore.">
 <div class="resource-logo"><img src="https://www.carershub.sg/frontend/web/cache/2500/87x58/agewell_rbg1787796052.png" alt="" loading="lazy" onerror="this.parentElement.remove()"></div>
 <div class="resource-card-body">
 <p class="eyebrow">Age Well SG</p>
@@ -82,7 +92,7 @@
 <a href="https://www.agewellsg.gov.sg/" target="_blank" rel="noopener noreferrer">Visit website &rarr;</a>
 </div>
 </article>
-<article class="card resource-card" data-search="activesg exercises for seniors discover simple, low-impact exercises designed for seniors to stay strong, mobile, and independent at any age.">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="activesg exercises for seniors discover simple, low-impact exercises designed for seniors to stay strong, mobile, and independent at any age.">
 <div class="resource-logo"><img src="https://www.carershub.sg/frontend/web/cache/2501/87x58/activesg1787796344.jpg" alt="" loading="lazy" onerror="this.parentElement.remove()"></div>
 <div class="resource-card-body">
 <p class="eyebrow">ActiveSG</p>
@@ -91,7 +101,7 @@
 <a href="https://www.activesgcircle.gov.sg/read/9-best-exercises-for-the-elderly" target="_blank" rel="noopener noreferrer">Visit website &rarr;</a>
 </div>
 </article>
-<article class="card resource-card" data-search="lien foundation gym tonic known affectionately as the &quot;uncle auntie gym&quot;, find preventive exercise intervention which efficiently combats frailty and minimises fall risk, designed specially for our pioneer and merdeka generations.">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="lien foundation gym tonic known affectionately as the &quot;uncle auntie gym&quot;, find preventive exercise intervention which efficiently combats frailty and minimises fall risk, designed specially for our pioneer and merdeka generations.">
 <div class="resource-logo"><img src="https://www.carershub.sg/frontend/web/cache/2522/87x58/gymtonic.logo1788223107.png" alt="" loading="lazy" onerror="this.parentElement.remove()"></div>
 <div class="resource-card-body">
 <p class="eyebrow">Lien Foundation</p>
@@ -100,7 +110,7 @@
 <a href="https://www.gymtonic.sg/locations" target="_blank" rel="noopener noreferrer">Visit website &rarr;</a>
 </div>
 </article>
-<article class="card resource-card" data-search="healthhub healthier sg screening learn about free health screenings for singaporeans aged 40 and above to detect health issues early, covering tests for diabetes, high blood pressure, cholesterol, and more.">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="healthhub healthier sg screening learn about free health screenings for singaporeans aged 40 and above to detect health issues early, covering tests for diabetes, high blood pressure, cholesterol, and more.">
 <div class="resource-logo"><img src="https://www.carershub.sg/frontend/web/cache/2342/87x58/healthhublogo1770086449.png" alt="" loading="lazy" onerror="this.parentElement.remove()"></div>
 <div class="resource-card-body">
 <p class="eyebrow">HealthHub</p>
@@ -109,7 +119,7 @@
 <a href="https://www.healthhub.sg/programmes/healthiersg-screening" target="_blank" rel="noopener noreferrer">Visit website &rarr;</a>
 </div>
 </article>
-<article class="card resource-card" data-search="healthhub healthy ageing hub discover evidence-based resources on healthy ageing, including nutrition, exercise, sleep, mental well-being, and staying socially connected.">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="healthhub healthy ageing hub discover evidence-based resources on healthy ageing, including nutrition, exercise, sleep, mental well-being, and staying socially connected.">
 <div class="resource-logo"><img src="https://www.carershub.sg/frontend/web/cache/2342/87x58/healthhublogo1770086449.png" alt="" loading="lazy" onerror="this.parentElement.remove()"></div>
 <div class="resource-card-body">
 <p class="eyebrow">HealthHub</p>
@@ -118,7 +128,7 @@
 <a href="https://www.healthhub.sg/programmes/healthy-ageing" target="_blank" rel="noopener noreferrer">Visit website &rarr;</a>
 </div>
 </article>
-<article class="card resource-card" data-search="aic (agency for integrated care) learning opportunities find enriching learning opportunities for seniors, from skills courses to digital literacy programmes, to stay engaged and keep learning.">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="aic (agency for integrated care) learning opportunities find enriching learning opportunities for seniors, from skills courses to digital literacy programmes, to stay engaged and keep learning.">
 <div class="resource-logo"><img src="https://www.carershub.sg/frontend/web/cache/2397/87x58/AIC-MainLogoRGB1776739173.jpg" alt="" loading="lazy" onerror="this.parentElement.remove()"></div>
 <div class="resource-card-body">
 <p class="eyebrow">AIC (Agency for Integrated Care)</p>
@@ -127,7 +137,7 @@
 <a href="https://www.aic.sg/Age-Well/Learning-and-Volunteerism/Learning-Opportunities" target="_blank" rel="noopener noreferrer">Visit website &rarr;</a>
 </div>
 </article>
-<article class="card resource-card" data-search="aic (agency for integrated care) volunteering opportunities find meaningful ways for seniors to give back through volunteering, community service, and mentorship programmes across singapore.">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="aic (agency for integrated care) volunteering opportunities find meaningful ways for seniors to give back through volunteering, community service, and mentorship programmes across singapore.">
 <div class="resource-logo"><img src="https://www.carershub.sg/frontend/web/cache/2397/87x58/AIC-MainLogoRGB1776739173.jpg" alt="" loading="lazy" onerror="this.parentElement.remove()"></div>
 <div class="resource-card-body">
 <p class="eyebrow">AIC (Agency for Integrated Care)</p>
@@ -141,7 +151,7 @@
 <section class="resource-category" id="cat-well-being" data-category="well-being" aria-labelledby="heading-well-being">
 <h2 id="heading-well-being">Caregiver Well-Being &amp; Self Care <span class="resource-count">10</span></h2>
 <div class="grid grid-2 resource-grid">
-<article class="card resource-card" data-search="lifesg caregiver stress learn about self-care and how to reach out for support if you are feeling overwhelmed.">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="lifesg caregiver stress learn about self-care and how to reach out for support if you are feeling overwhelmed.">
 <div class="resource-logo"><img src="https://www.carershub.sg/frontend/web/cache/2482/87x58/LifeSG_logo1787725796.jpg" alt="" loading="lazy" onerror="this.parentElement.remove()"></div>
 <div class="resource-card-body">
 <p class="eyebrow">LifeSG</p>
@@ -150,7 +160,7 @@
 <a href="https://www.life.gov.sg/guides/caregiving/caregiver-stress" target="_blank" rel="noopener noreferrer">Visit website &rarr;</a>
 </div>
 </article>
-<article class="card resource-card" data-search="vertis healthcare marketplace caregiver training on self-care learn what is self-care and how to put it into practice">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="vertis healthcare marketplace caregiver training on self-care learn what is self-care and how to put it into practice">
 <div class="resource-logo"><img src="https://www.carershub.sg/frontend/web/cache/2343/87x58/vertis-logo-black1770087566.png" alt="" loading="lazy" onerror="this.parentElement.remove()"></div>
 <div class="resource-card-body">
 <p class="eyebrow">Vertis Healthcare Marketplace</p>
@@ -159,7 +169,7 @@
 <a href="https://training-healthcare.vertis.digital/" target="_blank" rel="noopener noreferrer">Visit website &rarr;</a>
 </div>
 </article>
-<article class="card resource-card" data-search="mindline community mental health wayfinding tool find the right mental health support based on your needs with this guided wayfinding tool.">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="mindline community mental health wayfinding tool find the right mental health support based on your needs with this guided wayfinding tool.">
 <div class="resource-logo"><img src="https://www.carershub.sg/frontend/web/cache/2341/87x58/mindlinelogo1770085495.png" alt="" loading="lazy" onerror="this.parentElement.remove()"></div>
 <div class="resource-card-body">
 <p class="eyebrow">Mindline</p>
@@ -168,7 +178,7 @@
 <a href="https://mindline.sg" target="_blank" rel="noopener noreferrer">Visit website &rarr;</a>
 </div>
 </article>
-<article class="card resource-card" data-search="healthhub coping with social isolation explore strategies to help seniors and caregivers cope with social isolation and feel connected.">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="healthhub coping with social isolation explore strategies to help seniors and caregivers cope with social isolation and feel connected.">
 <div class="resource-logo"><img src="https://www.carershub.sg/frontend/web/cache/2342/87x58/healthhublogo1770086449.png" alt="" loading="lazy" onerror="this.parentElement.remove()"></div>
 <div class="resource-card-body">
 <p class="eyebrow">HealthHub</p>
@@ -177,7 +187,7 @@
 <a href="https://www.healthhub.sg/" target="_blank" rel="noopener noreferrer">Visit website &rarr;</a>
 </div>
 </article>
-<article class="card resource-card" data-search="healthhub coping with stress learn practical strategies to manage stress and protect your mental well-being as a caregiver.">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="healthhub coping with stress learn practical strategies to manage stress and protect your mental well-being as a caregiver.">
 <div class="resource-logo"><img src="https://www.carershub.sg/frontend/web/cache/2342/87x58/healthhublogo1770086449.png" alt="" loading="lazy" onerror="this.parentElement.remove()"></div>
 <div class="resource-card-body">
 <p class="eyebrow">HealthHub</p>
@@ -186,7 +196,7 @@
 <a href="https://www.healthhub.sg/" target="_blank" rel="noopener noreferrer">Visit website &rarr;</a>
 </div>
 </article>
-<article class="card resource-card" data-search="aic (agency for integrated care) managing stress and avoiding burnout learn to recognise early signs of stress and burnout and discover practical techniques to manage caregiving demands.">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="aic (agency for integrated care) managing stress and avoiding burnout learn to recognise early signs of stress and burnout and discover practical techniques to manage caregiving demands.">
 <div class="resource-logo"><img src="https://www.carershub.sg/frontend/web/cache/2397/87x58/AIC-MainLogoRGB1776739173.jpg" alt="" loading="lazy" onerror="this.parentElement.remove()"></div>
 <div class="resource-card-body">
 <p class="eyebrow">AIC (Agency for Integrated Care)</p>
@@ -195,7 +205,7 @@
 <a href="https://www.aic.sg/Caregiving-Support/Managing-Stress-and-Avoiding-Burnout" target="_blank" rel="noopener noreferrer">Visit website &rarr;</a>
 </div>
 </article>
-<article class="card resource-card" data-search="sg enable self care for caregivers build self-care routines with tips and activities to support caregiver mental health and prevent burnout.">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="sg enable self care for caregivers build self-care routines with tips and activities to support caregiver mental health and prevent burnout.">
 <div class="resource-logo"><img src="https://www.carershub.sg/frontend/web/cache/2428/87x58/SGE_RGB_Tagline17719987441779423027.png" alt="" loading="lazy" onerror="this.parentElement.remove()"></div>
 <div class="resource-card-body">
 <p class="eyebrow">SG Enable</p>
@@ -204,7 +214,7 @@
 <a href="https://www.enablingguide.sg/caregiver-learning-roadmap/self-care-for-caregivers" target="_blank" rel="noopener noreferrer">Visit website &rarr;</a>
 </div>
 </article>
-<article class="card resource-card" data-search="healthhub sleeping well learn how to improve sleep quality as a caregiver, from practical sleep hygiene tips to managing interrupted sleep.">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="healthhub sleeping well learn how to improve sleep quality as a caregiver, from practical sleep hygiene tips to managing interrupted sleep.">
 <div class="resource-logo"><img src="https://www.carershub.sg/frontend/web/cache/2342/87x58/healthhublogo1770086449.png" alt="" loading="lazy" onerror="this.parentElement.remove()"></div>
 <div class="resource-card-body">
 <p class="eyebrow">HealthHub</p>
@@ -213,7 +223,7 @@
 <a href="https://www.healthhub.sg/" target="_blank" rel="noopener noreferrer">Visit website &rarr;</a>
 </div>
 </article>
-<article class="card resource-card" data-search="touch community services touch care line a 24-hour helpline providing emotional support and guidance for caregivers and their families.">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="touch community services touch care line a 24-hour helpline providing emotional support and guidance for caregivers and their families.">
 <div class="resource-logo"><img src="https://www.carershub.sg/frontend/web/cache/2460/87x58/TOUCHlogo1787130314.png" alt="" loading="lazy" onerror="this.parentElement.remove()"></div>
 <div class="resource-card-body">
 <p class="eyebrow">TOUCH Community Services</p>
@@ -222,7 +232,7 @@
 <a href="https://www.touch.org.sg/get-assistance/caregivers.html" target="_blank" rel="noopener noreferrer">Visit website &rarr;</a>
 </div>
 </article>
-<article class="card resource-card" data-search="healthhub understanding depression explore a range of self-care tools and resources to help you better understand and manage your mental health">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="healthhub understanding depression explore a range of self-care tools and resources to help you better understand and manage your mental health">
 <div class="resource-logo"><img src="https://www.carershub.sg/frontend/web/cache/2342/87x58/healthhublogo1770086449.png" alt="" loading="lazy" onerror="this.parentElement.remove()"></div>
 <div class="resource-card-body">
 <p class="eyebrow">HealthHub</p>
@@ -236,7 +246,7 @@
 <section class="resource-category" id="cat-support-groups" data-category="support-groups" aria-labelledby="heading-support-groups">
 <h2 id="heading-support-groups">Support Groups &amp; Community Services <span class="resource-count">5</span></h2>
 <div class="grid grid-2 resource-grid">
-<article class="card resource-card" data-search="care corner singapore ltd care corner – counselling &amp; mental wellness professional counselling and mental wellness support for caregivers and their families.">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="care corner singapore ltd care corner – counselling &amp; mental wellness professional counselling and mental wellness support for caregivers and their families.">
 <div class="resource-card-body">
 <p class="eyebrow">Care Corner Singapore Ltd</p>
 <h3>Care Corner – Counselling &amp; Mental Wellness</h3>
@@ -244,7 +254,7 @@
 <a href="https://www.carecorner.org.sg/" target="_blank" rel="noopener noreferrer">Visit website &rarr;</a>
 </div>
 </article>
-<article class="card resource-card" data-search="club heal mental health support services access peer-led support groups, wellness programmes, and mental health resources for caregivers and individuals.">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="club heal mental health support services access peer-led support groups, wellness programmes, and mental health resources for caregivers and individuals.">
 <div class="resource-card-body">
 <p class="eyebrow">Club HEAL</p>
 <h3>Mental Health Support Services</h3>
@@ -252,7 +262,7 @@
 <a href="https://www.clubheal.org.sg/" target="_blank" rel="noopener noreferrer">Visit website &rarr;</a>
 </div>
 </article>
-<article class="card resource-card" data-search="aic (agency for integrated care) caregiver support groups connect with other caregivers through support groups for shared experiences, advice, and encouragement.">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="aic (agency for integrated care) caregiver support groups connect with other caregivers through support groups for shared experiences, advice, and encouragement.">
 <div class="resource-logo"><img src="https://www.carershub.sg/frontend/web/cache/2397/87x58/AIC-MainLogoRGB1776739173.jpg" alt="" loading="lazy" onerror="this.parentElement.remove()"></div>
 <div class="resource-card-body">
 <p class="eyebrow">AIC (Agency for Integrated Care)</p>
@@ -261,7 +271,7 @@
 <a href="https://www.aic.sg/caregiving/caregiver-support" target="_blank" rel="noopener noreferrer">Visit website &rarr;</a>
 </div>
 </article>
-<article class="card resource-card" data-search="dementia singapore caregiver support services support services that provide caregivers with a community to support their loved ones living with dementia">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="dementia singapore caregiver support services support services that provide caregivers with a community to support their loved ones living with dementia">
 <div class="resource-logo"><img src="https://www.carershub.sg/frontend/web/cache/2496/87x58/dementia-singapore1787792197.png" alt="" loading="lazy" onerror="this.parentElement.remove()"></div>
 <div class="resource-card-body">
 <p class="eyebrow">Dementia Singapore</p>
@@ -270,7 +280,7 @@
 <a href="https://dementia.org.sg/services/css/" target="_blank" rel="noopener noreferrer">Visit website &rarr;</a>
 </div>
 </article>
-<article class="card resource-card" data-search="touch community services touch caregiver support practical and emotional support for caregivers, including coaching, activities, and respite referrals.">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="touch community services touch caregiver support practical and emotional support for caregivers, including coaching, activities, and respite referrals.">
 <div class="resource-logo"><img src="https://www.carershub.sg/frontend/web/cache/2460/87x58/TOUCHlogo1787130314.png" alt="" loading="lazy" onerror="this.parentElement.remove()"></div>
 <div class="resource-card-body">
 <p class="eyebrow">TOUCH Community Services</p>
@@ -284,7 +294,7 @@
 <section class="resource-category" id="cat-care-services" data-category="care-services" aria-labelledby="heading-care-services">
 <h2 id="heading-care-services">Care Services &amp; Practical Support <span class="resource-count">6</span></h2>
 <div class="grid grid-2 resource-grid">
-<article class="card resource-card" data-search="lifesg caregiver support services find a list of home care services, community resources, and day care options to support your caregiving needs.">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="lifesg caregiver support services find a list of home care services, community resources, and day care options to support your caregiving needs.">
 <div class="resource-logo"><img src="https://www.carershub.sg/frontend/web/cache/2482/87x58/LifeSG_logo1787725796.jpg" alt="" loading="lazy" onerror="this.parentElement.remove()"></div>
 <div class="resource-card-body">
 <p class="eyebrow">LifeSG</p>
@@ -293,7 +303,7 @@
 <a href="https://www.life.gov.sg/guides/caregiving/caregiving-services" target="_blank" rel="noopener noreferrer">Visit website &rarr;</a>
 </div>
 </article>
-<article class="card resource-card" data-search="aic (agency for integrated care) care services respite refers to a short period of rest or relief from caregiving duties">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="aic (agency for integrated care) care services respite refers to a short period of rest or relief from caregiving duties">
 <div class="resource-logo"><img src="https://www.carershub.sg/frontend/web/cache/2397/87x58/AIC-MainLogoRGB1776739173.jpg" alt="" loading="lazy" onerror="this.parentElement.remove()"></div>
 <div class="resource-card-body">
 <p class="eyebrow">AIC (Agency for Integrated Care)</p>
@@ -302,7 +312,7 @@
 <a href="https://www.aic.sg/Care-Services" target="_blank" rel="noopener noreferrer">Visit website &rarr;</a>
 </div>
 </article>
-<article class="card resource-card" data-search="sg enable enabling guide access comprehensive resources for caregivers of persons with disabilities, including services and community support.">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="sg enable enabling guide access comprehensive resources for caregivers of persons with disabilities, including services and community support.">
 <div class="resource-logo"><img src="https://www.carershub.sg/frontend/web/cache/2428/87x58/SGE_RGB_Tagline17719987441779423027.png" alt="" loading="lazy" onerror="this.parentElement.remove()"></div>
 <div class="resource-card-body">
 <p class="eyebrow">SG Enable</p>
@@ -311,7 +321,7 @@
 <a href="https://www.enablingguide.sg/" target="_blank" rel="noopener noreferrer">Visit website &rarr;</a>
 </div>
 </article>
-<article class="card resource-card" data-search="homage homage caregiver support explore tailored home care services, including companionship, nursing care, and therapy, to support seniors at home.">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="homage homage caregiver support explore tailored home care services, including companionship, nursing care, and therapy, to support seniors at home.">
 <div class="resource-logo"><img src="https://www.carershub.sg/frontend/web/cache/2486/87x58/Homage_logo1787730423.png" alt="" loading="lazy" onerror="this.parentElement.remove()"></div>
 <div class="resource-card-body">
 <p class="eyebrow">Homage</p>
@@ -320,7 +330,7 @@
 <a href="https://www.homage.sg/" target="_blank" rel="noopener noreferrer">Visit website &rarr;</a>
 </div>
 </article>
-<article class="card resource-card" data-search="singapore red cross home monitoring &amp; befriending services discover befriending and home monitoring services for isolated seniors, including check-ins, companionship and support.">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="singapore red cross home monitoring &amp; befriending services discover befriending and home monitoring services for isolated seniors, including check-ins, companionship and support.">
 <div class="resource-logo"><img src="https://www.carershub.sg/frontend/web/cache/2476/87x58/Red-Cross-Singapore-logo1787711611.png" alt="" loading="lazy" onerror="this.parentElement.remove()"></div>
 <div class="resource-card-body">
 <p class="eyebrow">Singapore Red Cross</p>
@@ -329,7 +339,7 @@
 <a href="https://redcross.sg/" target="_blank" rel="noopener noreferrer">Visit website &rarr;</a>
 </div>
 </article>
-<article class="card resource-card" data-search="ntuc health home care &amp; nursing services access professional home care and nursing services to help seniors age comfortably and safely at home.">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="ntuc health home care &amp; nursing services access professional home care and nursing services to help seniors age comfortably and safely at home.">
 <div class="resource-card-body">
 <p class="eyebrow">NTUC Health</p>
 <h3>Home Care &amp; Nursing Services</h3>
@@ -342,7 +352,7 @@
 <section class="resource-category" id="cat-skills-training" data-category="skills-training" aria-labelledby="heading-skills-training">
 <h2 id="heading-skills-training">Caregiving Skills &amp; Training <span class="resource-count">10</span></h2>
 <div class="grid grid-2 resource-grid">
-<article class="card resource-card" data-search="lifesg caregiver guides read step-by-step navigational guides for new caregivers transitioning into their caregiving roles.">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="lifesg caregiver guides read step-by-step navigational guides for new caregivers transitioning into their caregiving roles.">
 <div class="resource-logo"><img src="https://www.carershub.sg/frontend/web/cache/2482/87x58/LifeSG_logo1787725796.jpg" alt="" loading="lazy" onerror="this.parentElement.remove()"></div>
 <div class="resource-card-body">
 <p class="eyebrow">LifeSG</p>
@@ -351,7 +361,7 @@
 <a href="https://www.life.gov.sg/guides/becoming-a-caregiver" target="_blank" rel="noopener noreferrer">Visit website &rarr;</a>
 </div>
 </article>
-<article class="card resource-card" data-search="aic (agency for integrated care) caregiver learning guidebook a guide for caregivers caring for seniors and persons with disabilities">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="aic (agency for integrated care) caregiver learning guidebook a guide for caregivers caring for seniors and persons with disabilities">
 <div class="resource-logo"><img src="https://www.carershub.sg/frontend/web/cache/2397/87x58/AIC-MainLogoRGB1776739173.jpg" alt="" loading="lazy" onerror="this.parentElement.remove()"></div>
 <div class="resource-card-body">
 <p class="eyebrow">AIC (Agency for Integrated Care)</p>
@@ -360,7 +370,7 @@
 <a href="http://www.for.sg/cg-learning-guidebook" target="_blank" rel="noopener noreferrer">Visit website &rarr;</a>
 </div>
 </article>
-<article class="card resource-card" data-search="montfort care caregiver resources and online course explore the caregiver workbook and online caregiver course that guide, support and empower caregivers in their journey.">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="montfort care caregiver resources and online course explore the caregiver workbook and online caregiver course that guide, support and empower caregivers in their journey.">
 <div class="resource-logo"><img src="https://www.carershub.sg/frontend/web/cache/2649/87x58/MontfortCare_Colour1790127400.png" alt="" loading="lazy" onerror="this.parentElement.remove()"></div>
 <div class="resource-card-body">
 <p class="eyebrow">Montfort Care</p>
@@ -369,7 +379,7 @@
 <a href="https://montfortcare.org.sg/services/caregiving/" target="_blank" rel="noopener noreferrer">Visit website &rarr;</a>
 </div>
 </article>
-<article class="card resource-card" data-search="home nursing foundation caregiver support and training programme access nurse and social workers-led training sessions that teach essential caregiving skills, from daily care routines to managing challenging behaviours.">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="home nursing foundation caregiver support and training programme access nurse and social workers-led training sessions that teach essential caregiving skills, from daily care routines to managing challenging behaviours.">
 <div class="resource-logo"><img src="https://www.carershub.sg/frontend/web/cache/2492/87x58/HNFLogo1787730994.png" alt="" loading="lazy" onerror="this.parentElement.remove()"></div>
 <div class="resource-card-body">
 <p class="eyebrow">Home Nursing Foundation</p>
@@ -378,7 +388,7 @@
 <a href="https://www.hnf.org.sg/services/caregiver-support-training-programme/" target="_blank" rel="noopener noreferrer">Visit website &rarr;</a>
 </div>
 </article>
-<article class="card resource-card" data-search="dementiahub caregiver training and courses find specialised courses and educational resources designed specifically to help caregivers support their loved ones with dementia">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="dementiahub caregiver training and courses find specialised courses and educational resources designed specifically to help caregivers support their loved ones with dementia">
 <div class="resource-logo"><img src="https://www.carershub.sg/frontend/web/cache/2468/87x58/dementia-hub-sg-logo1787205351.png" alt="" loading="lazy" onerror="this.parentElement.remove()"></div>
 <div class="resource-card-body">
 <p class="eyebrow">DementiaHub</p>
@@ -387,7 +397,7 @@
 <a href="https://www.dementiahub.sg/living-well-with-dementia/caregiver-training-and-courses/" target="_blank" rel="noopener noreferrer">Visit website &rarr;</a>
 </div>
 </article>
-<article class="card resource-card" data-search="vertis healthcare marketplace caregiver training course catalogue browse a list of caregiver training courses">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="vertis healthcare marketplace caregiver training course catalogue browse a list of caregiver training courses">
 <div class="resource-logo"><img src="https://www.carershub.sg/frontend/web/cache/2343/87x58/vertis-logo-black1770087566.png" alt="" loading="lazy" onerror="this.parentElement.remove()"></div>
 <div class="resource-card-body">
 <p class="eyebrow">Vertis Healthcare Marketplace</p>
@@ -396,7 +406,7 @@
 <a href="https://training-healthcare.vertis.digital/" target="_blank" rel="noopener noreferrer">Visit website &rarr;</a>
 </div>
 </article>
-<article class="card resource-card" data-search="vertis healthcare marketplace caregiver training on self-care learn what is self-care and how to put it into practice">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="vertis healthcare marketplace caregiver training on self-care learn what is self-care and how to put it into practice">
 <div class="resource-logo"><img src="https://www.carershub.sg/frontend/web/cache/2343/87x58/vertis-logo-black1770087566.png" alt="" loading="lazy" onerror="this.parentElement.remove()"></div>
 <div class="resource-card-body">
 <p class="eyebrow">Vertis Healthcare Marketplace</p>
@@ -405,7 +415,7 @@
 <a href="https://training-healthcare.vertis.digital/" target="_blank" rel="noopener noreferrer">Visit website &rarr;</a>
 </div>
 </article>
-<article class="card resource-card" data-search="homage caregiver training programs explore hands-on training courses covering essential home care skills such as transfer techniques, medication management, and fall prevention.">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="homage caregiver training programs explore hands-on training courses covering essential home care skills such as transfer techniques, medication management, and fall prevention.">
 <div class="resource-logo"><img src="https://www.carershub.sg/frontend/web/cache/2486/87x58/Homage_logo1787730423.png" alt="" loading="lazy" onerror="this.parentElement.remove()"></div>
 <div class="resource-card-body">
 <p class="eyebrow">Homage</p>
@@ -414,7 +424,7 @@
 <a href="https://www.homage.sg/caregiver-training/" target="_blank" rel="noopener noreferrer">Visit website &rarr;</a>
 </div>
 </article>
-<article class="card resource-card" data-search="my skills future courses to support caregivers training discover government-subsidized skills development courses tailored to build confidence and competence in caregiving">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="my skills future courses to support caregivers training discover government-subsidized skills development courses tailored to build confidence and competence in caregiving">
 <div class="resource-logo"><img src="https://www.carershub.sg/frontend/web/cache/2491/87x58/myskillfuture1787730424.png" alt="" loading="lazy" onerror="this.parentElement.remove()"></div>
 <div class="resource-card-body">
 <p class="eyebrow">My Skills Future</p>
@@ -423,7 +433,7 @@
 <a href="https://www.myskillsfuture.gov.sg/content/portal/en/portal-search/portal-search.html?fq=IsValid%3Atrue&amp;q=AIC-SSG%20Caregivers%20Training%20Catalogue" target="_blank" rel="noopener noreferrer">Visit website &rarr;</a>
 </div>
 </article>
-<article class="card resource-card" data-search="sg enable disability caregiving caregiver learning roadmap singapore">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="sg enable disability caregiving caregiver learning roadmap singapore">
 <div class="resource-logo"><img src="https://www.carershub.sg/frontend/web/cache/2428/87x58/SGE_RGB_Tagline17719987441779423027.png" alt="" loading="lazy" onerror="this.parentElement.remove()"></div>
 <div class="resource-card-body">
 <p class="eyebrow">SG Enable</p>
@@ -437,7 +447,7 @@
 <section class="resource-category" id="cat-counselling" data-category="counselling" aria-labelledby="heading-counselling">
 <h2 id="heading-counselling">Counselling Services <span class="resource-count">5</span></h2>
 <div class="grid grid-2 resource-grid">
-<article class="card resource-card" data-search="healthhub counselling for caregivers discover counselling services and emotional support resources for caregivers facing stress, grief, or burnout.">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="healthhub counselling for caregivers discover counselling services and emotional support resources for caregivers facing stress, grief, or burnout.">
 <div class="resource-logo"><img src="https://www.carershub.sg/frontend/web/cache/2342/87x58/healthhublogo1770086449.png" alt="" loading="lazy" onerror="this.parentElement.remove()"></div>
 <div class="resource-card-body">
 <p class="eyebrow">HealthHub</p>
@@ -446,7 +456,7 @@
 <a href="https://www.healthhub.sg/" target="_blank" rel="noopener noreferrer">Visit website &rarr;</a>
 </div>
 </article>
-<article class="card resource-card" data-search="mindline mindline.sg access free mental health resources, self-assessment tools, and guided support for caregivers and their families.">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="mindline mindline.sg access free mental health resources, self-assessment tools, and guided support for caregivers and their families.">
 <div class="resource-logo"><img src="https://www.carershub.sg/frontend/web/cache/2341/87x58/mindlinelogo1770085495.png" alt="" loading="lazy" onerror="this.parentElement.remove()"></div>
 <div class="resource-card-body">
 <p class="eyebrow">Mindline</p>
@@ -455,7 +465,7 @@
 <a href="https://mindline.sg/" target="_blank" rel="noopener noreferrer">Visit website &rarr;</a>
 </div>
 </article>
-<article class="card resource-card" data-search="aic (agency for integrated care) counselling services discover counselling services and support programmes for caregivers facing stress, anxiety, or caregiver burnout.">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="aic (agency for integrated care) counselling services discover counselling services and support programmes for caregivers facing stress, anxiety, or caregiver burnout.">
 <div class="resource-logo"><img src="https://www.carershub.sg/frontend/web/cache/2397/87x58/AIC-MainLogoRGB1776739173.jpg" alt="" loading="lazy" onerror="this.parentElement.remove()"></div>
 <div class="resource-card-body">
 <p class="eyebrow">AIC (Agency for Integrated Care)</p>
@@ -464,7 +474,7 @@
 <a href="https://www.aic.sg/Caregiving-Support/Counselling-Services" target="_blank" rel="noopener noreferrer">Visit website &rarr;</a>
 </div>
 </article>
-<article class="card resource-card" data-search="samaritans of singapore (sos) 24-hour hotline a confidential 24-hour hotline for anyone in emotional distress or crisis.">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="samaritans of singapore (sos) 24-hour hotline a confidential 24-hour hotline for anyone in emotional distress or crisis.">
 <div class="resource-card-body">
 <p class="eyebrow">Samaritans of Singapore (SOS)</p>
 <h3>24-hour Hotline</h3>
@@ -472,7 +482,7 @@
 <a href="https://www.sos.org.sg/" target="_blank" rel="noopener noreferrer">Visit website &rarr;</a>
 </div>
 </article>
-<article class="card resource-card" data-search="touch community services counselling services access free counselling sessions and community programmes designed for caregivers and families.">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="touch community services counselling services access free counselling sessions and community programmes designed for caregivers and families.">
 <div class="resource-logo"><img src="https://www.carershub.sg/frontend/web/cache/2460/87x58/TOUCHlogo1787130314.png" alt="" loading="lazy" onerror="this.parentElement.remove()"></div>
 <div class="resource-card-body">
 <p class="eyebrow">TOUCH Community Services</p>
@@ -486,7 +496,7 @@
 <section class="resource-category" id="cat-financial" data-category="financial" aria-labelledby="heading-financial">
 <h2 id="heading-financial">Financial Assistance &amp; Grants <span class="resource-count">8</span></h2>
 <div class="grid grid-2 resource-grid">
-<article class="card resource-card" data-search="lifesg financial assistance learn about the available subsidies, schemes, and grants that can help ease the financial costs of caregiving.">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="lifesg financial assistance learn about the available subsidies, schemes, and grants that can help ease the financial costs of caregiving.">
 <div class="resource-logo"><img src="https://www.carershub.sg/frontend/web/cache/2482/87x58/LifeSG_logo1787725796.jpg" alt="" loading="lazy" onerror="this.parentElement.remove()"></div>
 <div class="resource-card-body">
 <p class="eyebrow">LifeSG</p>
@@ -495,7 +505,7 @@
 <a href="https://www.life.gov.sg/guides/caregiving/financial-assistance" target="_blank" rel="noopener noreferrer">Visit website &rarr;</a>
 </div>
 </article>
-<article class="card resource-card" data-search="aic (agency for integrated care) financial assistance explore a comprehensive list of financial assistance schemes, subsidies, and grants for caregivers.">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="aic (agency for integrated care) financial assistance explore a comprehensive list of financial assistance schemes, subsidies, and grants for caregivers.">
 <div class="resource-logo"><img src="https://www.carershub.sg/frontend/web/cache/2397/87x58/AIC-MainLogoRGB1776739173.jpg" alt="" loading="lazy" onerror="this.parentElement.remove()"></div>
 <div class="resource-card-body">
 <p class="eyebrow">AIC (Agency for Integrated Care)</p>
@@ -504,7 +514,7 @@
 <a href="https://www.aic.sg/Care-Services/Financial-Assistance" target="_blank" rel="noopener noreferrer">Visit website &rarr;</a>
 </div>
 </article>
-<article class="card resource-card" data-search="home nursing foundation financial assistance learn about financial aid options, subsidies, and grants available to support your loved ones&#x27; care needs.">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="home nursing foundation financial assistance learn about financial aid options, subsidies, and grants available to support your loved ones&#x27; care needs.">
 <div class="resource-logo"><img src="https://www.carershub.sg/frontend/web/cache/2492/87x58/HNFLogo1787730994.png" alt="" loading="lazy" onerror="this.parentElement.remove()"></div>
 <div class="resource-card-body">
 <p class="eyebrow">Home Nursing Foundation</p>
@@ -513,7 +523,7 @@
 <a href="https://www.hnf.org.sg/" target="_blank" rel="noopener noreferrer">Visit website &rarr;</a>
 </div>
 </article>
-<article class="card resource-card" data-search="ministry of social and family development comcare access financial assistance and social support services for low-income individuals and families.">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="ministry of social and family development comcare access financial assistance and social support services for low-income individuals and families.">
 <div class="resource-card-body">
 <p class="eyebrow">Ministry of Social and Family Development</p>
 <h3>ComCare</h3>
@@ -521,7 +531,7 @@
 <a href="https://www.msf.gov.sg/assistance/ComCare/Pages/default.aspx" target="_blank" rel="noopener noreferrer">Visit website &rarr;</a>
 </div>
 </article>
-<article class="card resource-card" data-search="cpf board silver support scheme find out if your loved ones qualify for the silver support scheme, which provides quarterly cash payouts to low-income seniors.">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="cpf board silver support scheme find out if your loved ones qualify for the silver support scheme, which provides quarterly cash payouts to low-income seniors.">
 <div class="resource-logo"><img src="https://www.carershub.sg/frontend/web/cache/2523/87x58/cpf1788223741.png" alt="" loading="lazy" onerror="this.parentElement.remove()"></div>
 <div class="resource-card-body">
 <p class="eyebrow">CPF Board</p>
@@ -530,7 +540,7 @@
 <a href="https://www.cpf.gov.sg/member/retirement-income/government-support/silver-support-scheme" target="_blank" rel="noopener noreferrer">Visit website &rarr;</a>
 </div>
 </article>
-<article class="card resource-card" data-search="aic (agency for integrated care) seniors&#x27; mobility and enabling fund (smf) a government fund that helps seniors and caregivers afford assistive devices, home modifications, and transport costs.">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="aic (agency for integrated care) seniors&#x27; mobility and enabling fund (smf) a government fund that helps seniors and caregivers afford assistive devices, home modifications, and transport costs.">
 <div class="resource-logo"><img src="https://www.carershub.sg/frontend/web/cache/2397/87x58/AIC-MainLogoRGB1776739173.jpg" alt="" loading="lazy" onerror="this.parentElement.remove()"></div>
 <div class="resource-card-body">
 <p class="eyebrow">AIC (Agency for Integrated Care)</p>
@@ -539,7 +549,7 @@
 <a href="https://www.aic.sg/financial-assistance/seniors-mobility-and-enabling-fund-smf" target="_blank" rel="noopener noreferrer">Visit website &rarr;</a>
 </div>
 </article>
-<article class="card resource-card" data-search="ministry of social and family development baby bonus scheme find out about the baby bonus scheme that provides cash gifts, and child development account (cda) benefits for families with young children.">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="ministry of social and family development baby bonus scheme find out about the baby bonus scheme that provides cash gifts, and child development account (cda) benefits for families with young children.">
 <div class="resource-card-body">
 <p class="eyebrow">Ministry of Social and Family Development</p>
 <h3>Baby Bonus Scheme</h3>
@@ -547,7 +557,7 @@
 <a href="https://www.babybonus.msf.gov.sg/parent/" target="_blank" rel="noopener noreferrer">Visit website &rarr;</a>
 </div>
 </article>
-<article class="card resource-card" data-search="sg enable financial support for caregivers discover government schemes and grants designed to ease the financial burden of caregiving.">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="sg enable financial support for caregivers discover government schemes and grants designed to ease the financial burden of caregiving.">
 <div class="resource-logo"><img src="https://www.carershub.sg/frontend/web/cache/2428/87x58/SGE_RGB_Tagline17719987441779423027.png" alt="" loading="lazy" onerror="this.parentElement.remove()"></div>
 <div class="resource-card-body">
 <p class="eyebrow">SG Enable</p>
@@ -561,7 +571,7 @@
 <section class="resource-category" id="cat-conditions" data-category="conditions" aria-labelledby="heading-conditions">
 <h2 id="heading-conditions">Conditions &amp; Disabilities <span class="resource-count">11</span></h2>
 <div class="grid grid-2 resource-grid">
-<article class="card resource-card" data-search="cara dementia caregiver support access resources, training, and peer support for caregivers of people living with dementia.">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="cara dementia caregiver support access resources, training, and peer support for caregivers of people living with dementia.">
 <div class="resource-logo"><img src="https://www.carershub.sg/frontend/web/cache/2493/87x58/Cara-SG-Logo1787791970.png" alt="" loading="lazy" onerror="this.parentElement.remove()"></div>
 <div class="resource-card-body">
 <p class="eyebrow">CARA</p>
@@ -570,7 +580,7 @@
 <a href="https://cara.sg/" target="_blank" rel="noopener noreferrer">Visit website &rarr;</a>
 </div>
 </article>
-<article class="card resource-card" data-search="minds caregiver support access caregiver support groups, respite care, and resources for families of persons with intellectual disabilities.">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="minds caregiver support access caregiver support groups, respite care, and resources for families of persons with intellectual disabilities.">
 <div class="resource-logo"><img src="https://www.carershub.sg/frontend/web/cache/2494/87x58/minds-logo1787791971.jpg" alt="" loading="lazy" onerror="this.parentElement.remove()"></div>
 <div class="resource-card-body">
 <p class="eyebrow">MINDS</p>
@@ -579,7 +589,7 @@
 <a href="https://www.minds.org.sg/what-we-do/caregiver-support/" target="_blank" rel="noopener noreferrer">Visit website &rarr;</a>
 </div>
 </article>
-<article class="card resource-card" data-search="dementia singapore caregiver support services support services that provide caregivers with a community to support their loved ones living with dementia">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="dementia singapore caregiver support services support services that provide caregivers with a community to support their loved ones living with dementia">
 <div class="resource-logo"><img src="https://www.carershub.sg/frontend/web/cache/2496/87x58/dementia-singapore1787792197.png" alt="" loading="lazy" onerror="this.parentElement.remove()"></div>
 <div class="resource-card-body">
 <p class="eyebrow">Dementia Singapore</p>
@@ -588,7 +598,7 @@
 <a href="https://dementia.org.sg/services/css/" target="_blank" rel="noopener noreferrer">Visit website &rarr;</a>
 </div>
 </article>
-<article class="card resource-card" data-search="home nursing foundation caregiver support and training programme access nurse and social workers-led training sessions that teach essential caregiving skills, from daily care routines to managing challenging behaviours.">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="home nursing foundation caregiver support and training programme access nurse and social workers-led training sessions that teach essential caregiving skills, from daily care routines to managing challenging behaviours.">
 <div class="resource-logo"><img src="https://www.carershub.sg/frontend/web/cache/2492/87x58/HNFLogo1787730994.png" alt="" loading="lazy" onerror="this.parentElement.remove()"></div>
 <div class="resource-card-body">
 <p class="eyebrow">Home Nursing Foundation</p>
@@ -597,7 +607,7 @@
 <a href="https://www.hnf.org.sg/services/caregiver-support-training-programme/" target="_blank" rel="noopener noreferrer">Visit website &rarr;</a>
 </div>
 </article>
-<article class="card resource-card" data-search="dementiahub caregiver training and courses find specialised courses and educational resources designed specifically to help caregivers support their loved ones with dementia">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="dementiahub caregiver training and courses find specialised courses and educational resources designed specifically to help caregivers support their loved ones with dementia">
 <div class="resource-logo"><img src="https://www.carershub.sg/frontend/web/cache/2468/87x58/dementia-hub-sg-logo1787205351.png" alt="" loading="lazy" onerror="this.parentElement.remove()"></div>
 <div class="resource-card-body">
 <p class="eyebrow">DementiaHub</p>
@@ -606,7 +616,7 @@
 <a href="https://www.dementiahub.sg/living-well-with-dementia/caregiver-training-and-courses/" target="_blank" rel="noopener noreferrer">Visit website &rarr;</a>
 </div>
 </article>
-<article class="card resource-card" data-search="touch community services disability care support access practical assistance and community services for caregivers of persons with disabilities.">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="touch community services disability care support access practical assistance and community services for caregivers of persons with disabilities.">
 <div class="resource-logo"><img src="https://www.carershub.sg/frontend/web/cache/2460/87x58/TOUCHlogo1787130314.png" alt="" loading="lazy" onerror="this.parentElement.remove()"></div>
 <div class="resource-card-body">
 <p class="eyebrow">TOUCH Community Services</p>
@@ -615,7 +625,7 @@
 <a href="https://www.touch.org.sg/services/caregivers" target="_blank" rel="noopener noreferrer">Visit website &rarr;</a>
 </div>
 </article>
-<article class="card resource-card" data-search="spd disability support services access therapy, assistive technology, and community support for persons with disabilities and their caregivers.">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="spd disability support services access therapy, assistive technology, and community support for persons with disabilities and their caregivers.">
 <div class="resource-logo"><img src="https://www.carershub.sg/frontend/web/cache/2498/87x58/spd1787794870.jpg" alt="" loading="lazy" onerror="this.parentElement.remove()"></div>
 <div class="resource-card-body">
 <p class="eyebrow">SPD</p>
@@ -624,7 +634,7 @@
 <a href="https://www.spd.org.sg/" target="_blank" rel="noopener noreferrer">Visit website &rarr;</a>
 </div>
 </article>
-<article class="card resource-card" data-search="rainbow centre disability services and support find specialised support services for children and adults with disabilities, including therapy and education.">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="rainbow centre disability services and support find specialised support services for children and adults with disabilities, including therapy and education.">
 <div class="resource-card-body">
 <p class="eyebrow">Rainbow Centre</p>
 <h3>Disability Services and Support</h3>
@@ -632,7 +642,7 @@
 <a href="https://www.rainbowcentre.org.sg/" target="_blank" rel="noopener noreferrer">Visit website &rarr;</a>
 </div>
 </article>
-<article class="card resource-card" data-search="sg enable enabling guide access comprehensive resources for caregivers of persons with disabilities, including services and community support.">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="sg enable enabling guide access comprehensive resources for caregivers of persons with disabilities, including services and community support.">
 <div class="resource-logo"><img src="https://www.carershub.sg/frontend/web/cache/2428/87x58/SGE_RGB_Tagline17719987441779423027.png" alt="" loading="lazy" onerror="this.parentElement.remove()"></div>
 <div class="resource-card-body">
 <p class="eyebrow">SG Enable</p>
@@ -641,7 +651,7 @@
 <a href="https://www.sgenable.sg/" target="_blank" rel="noopener noreferrer">Visit website &rarr;</a>
 </div>
 </article>
-<article class="card resource-card" data-search="singapore national stroke association (snsa) stroke connect - support connect with stroke survivors and caregivers through peer support groups, community programs, and recovery assistance offered by the singapore national stroke association.">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="singapore national stroke association (snsa) stroke connect - support connect with stroke survivors and caregivers through peer support groups, community programs, and recovery assistance offered by the singapore national stroke association.">
 <div class="resource-logo"><img src="https://www.carershub.sg/frontend/web/cache/2495/87x58/Strokeconnect-logo1787792017.jpg" alt="" loading="lazy" onerror="this.parentElement.remove()"></div>
 <div class="resource-card-body">
 <p class="eyebrow">Singapore National Stroke Association (SNSA)</p>
@@ -650,7 +660,7 @@
 <a href="https://www.snsa.org.sg/strokeconnect" target="_blank" rel="noopener noreferrer">Visit website &rarr;</a>
 </div>
 </article>
-<article class="card resource-card" data-search="singhealth supporting persons with dementia access practical caregiver guides covering dementia symptoms, communication strategies, behavior management, and home safety adaptations.">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="singhealth supporting persons with dementia access practical caregiver guides covering dementia symptoms, communication strategies, behavior management, and home safety adaptations.">
 <div class="resource-logo"><img src="https://www.carershub.sg/frontend/web/cache/2497/87x58/singhealth1787792510.jpg" alt="" loading="lazy" onerror="this.parentElement.remove()"></div>
 <div class="resource-card-body">
 <p class="eyebrow">SingHealth</p>
@@ -664,7 +674,7 @@
 <section class="resource-category" id="cat-assistive-tech" data-category="assistive-tech" aria-labelledby="heading-assistive-tech">
 <h2 id="heading-assistive-tech">Assistive Devices &amp; Technology <span class="resource-count">7</span></h2>
 <div class="grid grid-2 resource-grid">
-<article class="card resource-card" data-search="aic (agency for integrated care) assistive technology find assistive devices and technology solutions that support seniors and persons with disabilities in daily living.">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="aic (agency for integrated care) assistive technology find assistive devices and technology solutions that support seniors and persons with disabilities in daily living.">
 <div class="resource-logo"><img src="https://www.carershub.sg/frontend/web/cache/2397/87x58/AIC-MainLogoRGB1776739173.jpg" alt="" loading="lazy" onerror="this.parentElement.remove()"></div>
 <div class="resource-card-body">
 <p class="eyebrow">AIC (Agency for Integrated Care)</p>
@@ -673,7 +683,7 @@
 <a href="https://www.aic.sg/assistive-technology" target="_blank" rel="noopener noreferrer">Visit website &rarr;</a>
 </div>
 </article>
-<article class="card resource-card" data-search="aic (agency for integrated care) seniors&#x27; mobility and enabling fund (smf) a government fund that helps seniors and caregivers afford assistive devices, home modifications, and transport costs.">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="aic (agency for integrated care) seniors&#x27; mobility and enabling fund (smf) a government fund that helps seniors and caregivers afford assistive devices, home modifications, and transport costs.">
 <div class="resource-logo"><img src="https://www.carershub.sg/frontend/web/cache/2397/87x58/AIC-MainLogoRGB1776739173.jpg" alt="" loading="lazy" onerror="this.parentElement.remove()"></div>
 <div class="resource-card-body">
 <p class="eyebrow">AIC (Agency for Integrated Care)</p>
@@ -682,7 +692,7 @@
 <a href="https://www.aic.sg/financial-assistance/seniors-mobility-and-enabling-fund-smf" target="_blank" rel="noopener noreferrer">Visit website &rarr;</a>
 </div>
 </article>
-<article class="card resource-card" data-search="sg enable assistive technology discover assistive technology solutions and support services for persons with disabilities and their caregivers.">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="sg enable assistive technology discover assistive technology solutions and support services for persons with disabilities and their caregivers.">
 <div class="resource-logo"><img src="https://www.carershub.sg/frontend/web/cache/2428/87x58/SGE_RGB_Tagline17719987441779423027.png" alt="" loading="lazy" onerror="this.parentElement.remove()"></div>
 <div class="resource-card-body">
 <p class="eyebrow">SG Enable</p>
@@ -691,7 +701,7 @@
 <a href="https://www.enablingguide.sg/" target="_blank" rel="noopener noreferrer">Visit website &rarr;</a>
 </div>
 </article>
-<article class="card resource-card" data-search="tech able assistive technology centre explore a wide range of assistive technologies, from mobility aids to communication devices, designed for persons with disabilities.">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="tech able assistive technology centre explore a wide range of assistive technologies, from mobility aids to communication devices, designed for persons with disabilities.">
 <div class="resource-card-body">
 <p class="eyebrow">Tech Able</p>
 <h3>Assistive Technology Centre</h3>
@@ -699,7 +709,7 @@
 <a href="https://www.techable.sg/" target="_blank" rel="noopener noreferrer">Visit website &rarr;</a>
 </div>
 </article>
-<article class="card resource-card" data-search="age+ age+ living lab discover innovative assistive technologies designed to improve the lives of seniors and their caregivers.">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="age+ age+ living lab discover innovative assistive technologies designed to improve the lives of seniors and their caregivers.">
 <div class="resource-logo"><img src="https://www.carershub.sg/frontend/web/cache/2553/87x58/sgassist1788396797.jpg" alt="" loading="lazy" onerror="this.parentElement.remove()"></div>
 <div class="resource-card-body">
 <p class="eyebrow">age+</p>
@@ -708,7 +718,7 @@
 <a href="https://ageplus.sg/" target="_blank" rel="noopener noreferrer">Visit website &rarr;</a>
 </div>
 </article>
-<article class="card resource-card" data-search="imda mobile access for seniors subsidised smartphone (from $20) and a 2-year mobile plan at $5.10 a month for lower-income seniors aged 60 and above, so they can stay connected and go digital.">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="imda mobile access for seniors subsidised smartphone (from $20) and a 2-year mobile plan at $5.10 a month for lower-income seniors aged 60 and above, so they can stay connected and go digital.">
 <div class="resource-logo"><img src="assets/images/imda-logo.webp" alt="" loading="lazy" onerror="this.parentElement.remove()"></div>
 <div class="resource-card-body">
 <p class="eyebrow">IMDA</p>
@@ -717,7 +727,7 @@
 <a href="https://www.imda.gov.sg/how-we-can-help/mobile-access-for-seniors" target="_blank" rel="noopener noreferrer">Visit website &rarr;</a>
 </div>
 </article>
-<article class="card resource-card" data-search="imda digitalaccess@home subsidised home wi-fi (from $5 a month) and a laptop or tablet for lower-income households, so the whole family can get online at home.">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="imda digitalaccess@home subsidised home wi-fi (from $5 a month) and a laptop or tablet for lower-income households, so the whole family can get online at home.">
 <div class="resource-logo"><img src="assets/images/imda-logo.webp" alt="" loading="lazy" onerror="this.parentElement.remove()"></div>
 <div class="resource-card-body">
 <p class="eyebrow">IMDA</p>
@@ -731,7 +741,7 @@
 <section class="resource-category" id="cat-home-safety" data-category="home-safety" aria-labelledby="heading-home-safety">
 <h2 id="heading-home-safety">Home Safety <span class="resource-count">5</span></h2>
 <div class="grid grid-2 resource-grid">
-<article class="card resource-card" data-search="buddy of parents (bop) buddy of parents (bop) discover how buddy of parents (bop) enhances the quality of life for seniors in singapore with innovative ai-powered smart home solutions designed to keep them safe and independent at home">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="buddy of parents (bop) buddy of parents (bop) discover how buddy of parents (bop) enhances the quality of life for seniors in singapore with innovative ai-powered smart home solutions designed to keep them safe and independent at home">
 <div class="resource-logo"><img src="https://www.carershub.sg/frontend/web/cache/2762/87x58/BOPLogo1795401401.png" alt="" loading="lazy" onerror="this.parentElement.remove()"></div>
 <div class="resource-card-body">
 <p class="eyebrow">Buddy Of Parents (BOP)</p>
@@ -740,7 +750,7 @@
 <a href="https://www.buddyofparents.sg/" target="_blank" rel="noopener noreferrer">Visit website &rarr;</a>
 </div>
 </article>
-<article class="card resource-card" data-search="carebell carebell understand the 24/7 emergency monitoring service to give your loved ones instant access to help when they need it most.">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="carebell carebell understand the 24/7 emergency monitoring service to give your loved ones instant access to help when they need it most.">
 <div class="resource-logo"><img src="https://www.carershub.sg/frontend/web/cache/2553/87x58/sgassist1788396797.jpg" alt="" loading="lazy" onerror="this.parentElement.remove()"></div>
 <div class="resource-card-body">
 <p class="eyebrow">CareBell</p>
@@ -749,7 +759,7 @@
 <a href="https://www.carebell.sg/" target="_blank" rel="noopener noreferrer">Visit website &rarr;</a>
 </div>
 </article>
-<article class="card resource-card" data-search="home+ home+ explore home monitoring systems to make your home safer for seniors.">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="home+ home+ explore home monitoring systems to make your home safer for seniors.">
 <div class="resource-logo"><img src="https://www.carershub.sg/frontend/web/cache/2476/87x58/Red-Cross-Singapore-logo1787711611.png" alt="" loading="lazy" onerror="this.parentElement.remove()"></div>
 <div class="resource-card-body">
 <p class="eyebrow">HoME+</p>
@@ -758,7 +768,7 @@
 <a href="https://www.hometechsg.com/" target="_blank" rel="noopener noreferrer">Visit website &rarr;</a>
 </div>
 </article>
-<article class="card resource-card" data-search="hdb enhancement for active seniors (ease) learn about government subsidies of up to 95% to install elderly-friendly safety features like grab bars and ramps in your home.">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="hdb enhancement for active seniors (ease) learn about government subsidies of up to 95% to install elderly-friendly safety features like grab bars and ramps in your home.">
 <div class="resource-logo"><img src="https://www.carershub.sg/frontend/web/cache/2502/87x58/hdb-logo-small1787802180.png" alt="" loading="lazy" onerror="this.parentElement.remove()"></div>
 <div class="resource-card-body">
 <p class="eyebrow">HDB</p>
@@ -767,7 +777,7 @@
 <a href="https://www.hdb.gov.sg/residential/living-in-an-hdb-flat/for-our-seniors/ease" target="_blank" rel="noopener noreferrer">Visit website &rarr;</a>
 </div>
 </article>
-<article class="card resource-card" data-search="lb techcare lb techcare learn how smart home sensors, emergency alert systems, and digital check-ins help keep vulnerable seniors safe when living alone.">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="lb techcare lb techcare learn how smart home sensors, emergency alert systems, and digital check-ins help keep vulnerable seniors safe when living alone.">
 <div class="resource-logo"><img src="https://www.carershub.sg/frontend/web/cache/2508/87x58/lb1787898929.jpg" alt="" loading="lazy" onerror="this.parentElement.remove()"></div>
 <div class="resource-card-body">
 <p class="eyebrow">LB TechCare</p>
@@ -781,7 +791,7 @@
 <section class="resource-category" id="cat-respite" data-category="respite" aria-labelledby="heading-respite">
 <h2 id="heading-respite">Respite Care <span class="resource-count">4</span></h2>
 <div class="grid grid-2 resource-grid">
-<article class="card resource-card" data-search="homage enhanced home personal care (hpc+) learn about this enhanced home personal care service that provides caregivers with respite, offering trained caregivers to look after your loved ones at home.">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="homage enhanced home personal care (hpc+) learn about this enhanced home personal care service that provides caregivers with respite, offering trained caregivers to look after your loved ones at home.">
 <div class="resource-logo"><img src="https://www.carershub.sg/frontend/web/cache/2486/87x58/Homage_logo1787730423.png" alt="" loading="lazy" onerror="this.parentElement.remove()"></div>
 <div class="resource-card-body">
 <p class="eyebrow">Homage</p>
@@ -790,7 +800,7 @@
 <a href="https://www.homage.sg/respite-care/" target="_blank" rel="noopener noreferrer">Visit website &rarr;</a>
 </div>
 </article>
-<article class="card resource-card" data-search="homeassist homeassist access subsidised home care services, including personal care and companionship, to give caregivers a break.">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="homeassist homeassist access subsidised home care services, including personal care and companionship, to give caregivers a break.">
 <div class="resource-logo"><img src="https://www.carershub.sg/frontend/web/cache/2481/87x58/CWA-logo1787725476.jpg" alt="" loading="lazy" onerror="this.parentElement.remove()"></div>
 <div class="resource-card-body">
 <p class="eyebrow">HomeAssist</p>
@@ -799,7 +809,7 @@
 <a href="https://www.homeassist.sg/" target="_blank" rel="noopener noreferrer">Visit website &rarr;</a>
 </div>
 </article>
-<article class="card resource-card" data-search="aic (agency for integrated care) household services scheme learn about this programme that provides subsidised household services to families who need support.">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="aic (agency for integrated care) household services scheme learn about this programme that provides subsidised household services to families who need support.">
 <div class="resource-logo"><img src="https://www.carershub.sg/frontend/web/cache/2397/87x58/AIC-MainLogoRGB1776739173.jpg" alt="" loading="lazy" onerror="this.parentElement.remove()"></div>
 <div class="resource-card-body">
 <p class="eyebrow">AIC (Agency for Integrated Care)</p>
@@ -808,7 +818,7 @@
 <a href="https://www.aic.sg/caregiving/household-services-scheme" target="_blank" rel="noopener noreferrer">Visit website &rarr;</a>
 </div>
 </article>
-<article class="card resource-card" data-search="aic (agency for integrated care) nursing home respite care discover how nursing home respite care works, offering short-term stays for seniors to give caregivers a much-needed break.">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="aic (agency for integrated care) nursing home respite care discover how nursing home respite care works, offering short-term stays for seniors to give caregivers a much-needed break.">
 <div class="resource-logo"><img src="https://www.carershub.sg/frontend/web/cache/2397/87x58/AIC-MainLogoRGB1776739173.jpg" alt="" loading="lazy" onerror="this.parentElement.remove()"></div>
 <div class="resource-card-body">
 <p class="eyebrow">AIC (Agency for Integrated Care)</p>
@@ -822,7 +832,7 @@
 <section class="resource-category" id="cat-future-legacy" data-category="future-legacy" aria-labelledby="heading-future-legacy">
 <h2 id="heading-future-legacy">Future &amp; Legacy Planning <span class="resource-count">6</span></h2>
 <div class="grid grid-2 resource-grid">
-<article class="card resource-card" data-search="home nursing foundation advance care planning learn about advance care planning and how to help your loved ones make informed decisions about their future care.">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="home nursing foundation advance care planning learn about advance care planning and how to help your loved ones make informed decisions about their future care.">
 <div class="resource-logo"><img src="https://www.carershub.sg/frontend/web/cache/2492/87x58/HNFLogo1787730994.png" alt="" loading="lazy" onerror="this.parentElement.remove()"></div>
 <div class="resource-card-body">
 <p class="eyebrow">Home Nursing Foundation</p>
@@ -831,7 +841,7 @@
 <a href="https://www.hnf.org.sg/" target="_blank" rel="noopener noreferrer">Visit website &rarr;</a>
 </div>
 </article>
-<article class="card resource-card" data-search="aic (agency for integrated care) lasting power of attorney learn how to set up a lasting power of attorney (lpa) to ensure your loved one&#x27;s affairs are managed according to their wishes.">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="aic (agency for integrated care) lasting power of attorney learn how to set up a lasting power of attorney (lpa) to ensure your loved one&#x27;s affairs are managed according to their wishes.">
 <div class="resource-logo"><img src="https://www.carershub.sg/frontend/web/cache/2397/87x58/AIC-MainLogoRGB1776739173.jpg" alt="" loading="lazy" onerror="this.parentElement.remove()"></div>
 <div class="resource-card-body">
 <p class="eyebrow">AIC (Agency for Integrated Care)</p>
@@ -840,7 +850,7 @@
 <a href="https://www.aic.sg/Caregiving-Support/Lasting-Power-Of-Attorney-LPA" target="_blank" rel="noopener noreferrer">Visit website &rarr;</a>
 </div>
 </article>
-<article class="card resource-card" data-search="my legacy my legacy find out what you can do to help your loved ones make arrangements according to their wishes when the time comes">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="my legacy my legacy find out what you can do to help your loved ones make arrangements according to their wishes when the time comes">
 <div class="resource-logo"><img src="https://www.carershub.sg/frontend/web/cache/2344/87x58/mylegacylogo1770090902.png" alt="" loading="lazy" onerror="this.parentElement.remove()"></div>
 <div class="resource-card-body">
 <p class="eyebrow">My Legacy</p>
@@ -849,7 +859,7 @@
 <a href="https://www.mylegacy.life.gov.sg/" target="_blank" rel="noopener noreferrer">Visit website &rarr;</a>
 </div>
 </article>
-<article class="card resource-card" data-search="homage homage guide to wills &amp; estate planning learn how to plan for your family&#x27;s future, including wills, estate planning, and legacy arrangements.">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="homage homage guide to wills &amp; estate planning learn how to plan for your family&#x27;s future, including wills, estate planning, and legacy arrangements.">
 <div class="resource-logo"><img src="https://www.carershub.sg/frontend/web/cache/2486/87x58/Homage_logo1787730423.png" alt="" loading="lazy" onerror="this.parentElement.remove()"></div>
 <div class="resource-card-body">
 <p class="eyebrow">Homage</p>
@@ -858,7 +868,7 @@
 <a href="https://www.homage.sg/family-care-planning/" target="_blank" rel="noopener noreferrer">Visit website &rarr;</a>
 </div>
 </article>
-<article class="card resource-card" data-search="cpf board cpf nomination find out how cpf savings are distributed after death and how to make a cpf nomination to ensure your wishes are carried out.">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="cpf board cpf nomination find out how cpf savings are distributed after death and how to make a cpf nomination to ensure your wishes are carried out.">
 <div class="resource-logo"><img src="https://www.carershub.sg/frontend/web/cache/2523/87x58/cpf1788223741.png" alt="" loading="lazy" onerror="this.parentElement.remove()"></div>
 <div class="resource-card-body">
 <p class="eyebrow">CPF Board</p>
@@ -867,7 +877,7 @@
 <a href="https://www.cpf.gov.sg/member/retirement-income/bequest" target="_blank" rel="noopener noreferrer">Visit website &rarr;</a>
 </div>
 </article>
-<article class="card resource-card" data-search="ministry of social and family development deputyship learn about deputyship and how to apply for court-appointed decision-making authority for loved ones who lack mental capacity.">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="ministry of social and family development deputyship learn about deputyship and how to apply for court-appointed decision-making authority for loved ones who lack mental capacity.">
 <div class="resource-card-body">
 <p class="eyebrow">Ministry of Social and Family Development</p>
 <h3>Deputyship</h3>
@@ -880,7 +890,7 @@
 <section class="resource-category" id="cat-end-of-life" data-category="end-of-life" aria-labelledby="heading-end-of-life">
 <h2 id="heading-end-of-life">End-of-Life Care <span class="resource-count">4</span></h2>
 <div class="grid grid-2 resource-grid">
-<article class="card resource-card" data-search="homage homage guide to hospice care learn about the scope of hospice care in singapore, including inpatient, day, and home care options, along with advice on choosing the right provider.">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="homage homage guide to hospice care learn about the scope of hospice care in singapore, including inpatient, day, and home care options, along with advice on choosing the right provider.">
 <div class="resource-logo"><img src="https://www.carershub.sg/frontend/web/cache/2486/87x58/Homage_logo1787730423.png" alt="" loading="lazy" onerror="this.parentElement.remove()"></div>
 <div class="resource-card-body">
 <p class="eyebrow">Homage</p>
@@ -889,7 +899,7 @@
 <a href="https://www.homage.sg/hospice-care/" target="_blank" rel="noopener noreferrer">Visit website &rarr;</a>
 </div>
 </article>
-<article class="card resource-card" data-search="aic (agency for integrated care) home palliative care discover how to arrange medical, nursing, and emotional support services so terminally ill patients can spend their final days at home with dignity and comfort.">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="aic (agency for integrated care) home palliative care discover how to arrange medical, nursing, and emotional support services so terminally ill patients can spend their final days at home with dignity and comfort.">
 <div class="resource-logo"><img src="https://www.carershub.sg/frontend/web/cache/2397/87x58/AIC-MainLogoRGB1776739173.jpg" alt="" loading="lazy" onerror="this.parentElement.remove()"></div>
 <div class="resource-card-body">
 <p class="eyebrow">AIC (Agency for Integrated Care)</p>
@@ -898,7 +908,7 @@
 <a href="https://www.aic.sg/Care-Services/Home-Palliative-Care" target="_blank" rel="noopener noreferrer">Visit website &rarr;</a>
 </div>
 </article>
-<article class="card resource-card" data-search="methodist welfare services (mws) mws home care &amp; community services find home nursing, medical care, and end-of-life palliative support for frail or terminally ill seniors living at home.">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="methodist welfare services (mws) mws home care &amp; community services find home nursing, medical care, and end-of-life palliative support for frail or terminally ill seniors living at home.">
 <div class="resource-logo"><img src="https://www.carershub.sg/frontend/web/cache/2507/87x58/mws-logo1787898766.png" alt="" loading="lazy" onerror="this.parentElement.remove()"></div>
 <div class="resource-card-body">
 <p class="eyebrow">Methodist Welfare Services (MWS)</p>
@@ -907,7 +917,7 @@
 <a href="https://www.mws.org.sg/" target="_blank" rel="noopener noreferrer">Visit website &rarr;</a>
 </div>
 </article>
-<article class="card resource-card" data-search="singapore hospice council singapore hospice council shc provides support and resources for caregivers about end-of-life care.">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="singapore hospice council singapore hospice council shc provides support and resources for caregivers about end-of-life care.">
 <div class="resource-logo"><img src="https://www.carershub.sg/frontend/web/cache/2469/87x58/singapore-hospice-logo1787205732.png" alt="" loading="lazy" onerror="this.parentElement.remove()"></div>
 <div class="resource-card-body">
 <p class="eyebrow">Singapore Hospice Council</p>
@@ -921,7 +931,7 @@
 <section class="resource-category" id="cat-work-employment" data-category="work-employment" aria-labelledby="heading-work-employment">
 <h2 id="heading-work-employment">Work &amp; Employment Support <span class="resource-count">5</span></h2>
 <div class="grid grid-2 resource-grid">
-<article class="card resource-card" data-search="fastjobs fastjobs an award-winning mobile app that helps non-executive job seekers connect with reliable employers quickly and easily.">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="fastjobs fastjobs an award-winning mobile app that helps non-executive job seekers connect with reliable employers quickly and easily.">
 <div class="resource-logo"><img src="https://www.carershub.sg/frontend/web/cache/2348/87x58/fastjobslogo1770174017.png" alt="" loading="lazy" onerror="this.parentElement.remove()"></div>
 <div class="resource-card-body">
 <p class="eyebrow">FastJobs</p>
@@ -930,7 +940,7 @@
 <a href="https://www.fastjobs.sg/" target="_blank" rel="noopener noreferrer">Visit website &rarr;</a>
 </div>
 </article>
-<article class="card resource-card" data-search="indeed indeed find flexible part-time jobs">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="indeed indeed find flexible part-time jobs">
 <div class="resource-logo"><img src="https://www.carershub.sg/frontend/web/cache/2347/87x58/indeedlogo1770173653.png" alt="" loading="lazy" onerror="this.parentElement.remove()"></div>
 <div class="resource-card-body">
 <p class="eyebrow">Indeed</p>
@@ -939,7 +949,7 @@
 <a href="https://sg.indeed.com/q-part-time-flexible-jobs.html?vjk=3e808f99509d8db3" target="_blank" rel="noopener noreferrer">Visit website &rarr;</a>
 </div>
 </article>
-<article class="card resource-card" data-search="silverjobs (by e2i) silverjobs silver job portal is created with seniors in mind to help them to explore work in the various sectors for meaningful retirement.">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="silverjobs (by e2i) silverjobs silver job portal is created with seniors in mind to help them to explore work in the various sectors for meaningful retirement.">
 <div class="resource-logo"><img src="https://www.carershub.sg/frontend/web/cache/2424/87x58/SILVERJOBS1779354911.png" alt="" loading="lazy" onerror="this.parentElement.remove()"></div>
 <div class="resource-card-body">
 <p class="eyebrow">SilverJobs (by e2i)</p>
@@ -948,7 +958,7 @@
 <a href="https://www.e2i.com.sg/silverjobs/" target="_blank" rel="noopener noreferrer">Visit website &rarr;</a>
 </div>
 </article>
-<article class="card resource-card" data-search="jobstreet jobstreet find part-time jobs">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="jobstreet jobstreet find part-time jobs">
 <div class="resource-logo"><img src="https://www.carershub.sg/frontend/web/cache/2346/87x58/jobstreetbyseeklogo1770173506.png" alt="" loading="lazy" onerror="this.parentElement.remove()"></div>
 <div class="resource-card-body">
 <p class="eyebrow">Jobstreet</p>
@@ -957,7 +967,7 @@
 <a href="https://www.mycareersfuture.gov.sg/search/part-time-jobs" target="_blank" rel="noopener noreferrer">Visit website &rarr;</a>
 </div>
 </article>
-<article class="card resource-card" data-search="my careers future my careers future find flexible part-time jobs">
+<article class="card resource-card" lang="en-SG" translate="no" data-search="my careers future my careers future find flexible part-time jobs">
 <div class="resource-logo"><img src="https://www.carershub.sg/frontend/web/cache/2345/87x58/mycareersfuturelogo1770173267.png" alt="" loading="lazy" onerror="this.parentElement.remove()"></div>
 <div class="resource-card-body">
 <p class="eyebrow">My Careers Future</p>
@@ -981,7 +991,7 @@
 <div><h3>Care for the caregiver</h3><p>Supporting youth and adult caregivers in Singapore.</p></div>
 <div><h3>Speak with the team</h3><p>Monday to Friday, 9am&ndash;5pm</p><a href="contact.html">Contact &amp; registration &rarr;</a></div>
 </div><div class="container footer-bottom"><small>Practical help, room to recharge and a community that understands.</small></div></footer>
-<script src="js/carershub-articles.js" defer></script><script src="js/main.js">
+<script src="js/translations.js"></script><script src="js/i18n.js"></script><script src="js/carershub-articles.js" defer></script><script src="js/main.js">
 </script>
 <script>
 (function () {
@@ -993,6 +1003,9 @@
   var pager = document.getElementById('resource-pagination');
   var activeCategory = 'all';
   var currentPage = 1;
+  function translate(label) {
+    return window.P3HI18n ? window.P3HI18n.translate(label) : label;
+  }
   function renderPagination(totalPages) {
     pager.innerHTML = '';
     if (totalPages <= 1) return;
@@ -1010,11 +1023,11 @@
       });
       return btn;
     };
-    pager.appendChild(makeBtn('‹ Prev', currentPage - 1, currentPage === 1, false));
+    pager.appendChild(makeBtn(translate('‹ Prev'), currentPage - 1, currentPage === 1, false));
     for (var p = 1; p <= totalPages; p++) {
       pager.appendChild(makeBtn(String(p), p, false, p === currentPage));
     }
-    pager.appendChild(makeBtn('Next ›', currentPage + 1, currentPage === totalPages, false));
+    pager.appendChild(makeBtn(translate('Next ›'), currentPage + 1, currentPage === totalPages, false));
   }
   function apply() {
     var q = (search.value || '').toLowerCase().trim();
@@ -1037,10 +1050,11 @@
     });
     empty.hidden = matching.length !== 0;
     if (matching.length === 0) {
-      status.textContent = 'No resources match.';
+      status.textContent = translate('No resources match.');
     } else {
       var end = Math.min(start + PAGE_SIZE, matching.length);
-      status.textContent = 'Showing ' + (start + 1) + '–' + end + ' of ' + matching.length + ' resources.';
+      status.textContent = translate('Showing {start}–{end} of {total} resources.')
+        .replace('{start}', start + 1).replace('{end}', end).replace('{total}', matching.length);
     }
     renderPagination(totalPages);
   }
@@ -1054,6 +1068,7 @@
       if (target) target.scrollIntoView({ block: 'start' });
     }
   }
+  document.addEventListener('p3h:languagechange', apply);
   search.addEventListener('input', function () { currentPage = 1; apply(); });
   categorySelect.addEventListener('change', function () { selectCategory(categorySelect.value, true); });
   var hashCategory = decodeURIComponent(location.hash.slice(1)).replace(/^cat-/, '');

@@ -31,7 +31,7 @@
   let doc = await load('index.html?lang=en');
   frame.contentWindow.localStorage.removeItem('p3h-language');
   doc = await load('index.html');
-  check('First visit defaults to English', doc.documentElement.lang === 'en-SG' && doc.querySelector('h1').textContent.includes('Four pillars of care.'));
+  check('First visit defaults to English', doc.documentElement.lang === 'en-SG' && doc.querySelector('h1').textContent.includes('Support for your caregiving journey.'));
   for (const page of ['index.html', 'activities.html', 'eligibility.html', 'resources.html', 'contact.html', 'caregiving-journey.html', 'tzuchi-resources.html']) {
     doc = await load(`${page}?lang=en`);
     const texts = [], attrs = [];

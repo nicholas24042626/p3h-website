@@ -45,3 +45,11 @@
 .staff-editor .button-danger:hover { background: #fff1f1; }
 #activity-editor-heading { margin-bottom: var(--space-3); }
 @media print { .staff-section, #staff-access { display: none !important; } }
+
+.caregiver-voices { background: var(--blue-050); }
+.caregiver-voices .voice-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: var(--grid-gap); margin-top: var(--space-4); }
+.caregiver-voices article { background: white; border: 1px solid var(--line); border-top: 4px solid var(--teal); border-radius: 20px; padding: var(--card-padding); }
+.caregiver-voices article + article { border-top-color: var(--coral); }
+.caregiver-voices article > * { margin: 0; }
+.caregiver-voices article h3 { margin-block: .75rem; font-size: 1.35rem; line-height: 1.4; }
+@media (max-width: 760px) { .caregiver-voices .voice-grid { grid-template-columns: 1fr; } }
