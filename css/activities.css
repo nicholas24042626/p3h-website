@@ -52,4 +52,6 @@
 .caregiver-voices article + article { border-top-color: var(--coral); }
 .caregiver-voices article > * { margin: 0; }
 .caregiver-voices article h3 { margin-block: .75rem; font-size: 1.35rem; line-height: 1.4; }
+.caregiver-voices article p + p { margin-top: .75rem; }
+.caregiver-voices .voice-attribution { margin-top: 1rem; font-weight: 700; }
 @media (max-width: 760px) { .caregiver-voices .voice-grid { grid-template-columns: 1fr; } }
